@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T06:04:07.640638Z",
+  "totals": {
+    "zerion": 143255122.48,
+    "debank": 142910797.04
+  },
+  "assets": {
+    "GNO": {
+      "quantity": 1427652.4704,
+      "value": 102227214.96
+    },
+    "EURE": {
+      "quantity": 6391196.7224,
+      "value": 6910396.23
+    },
+    "OSGNO": {
+      "quantity": 78226.6479,
+      "value": 6710812.22
+    },
+    "COW": {
+      "quantity": 81111756.9233,
+      "value": 6633019.37
+    },
+    "USDC": {
+      "quantity": 6359964.6923,
+      "value": 6347570.02
+    },
+    "SAFE": {
+      "quantity": 97148987.6549,
+      "value": 5770778.37
+    },
+    "STETH": {
+      "quantity": 1737.5672,
+      "value": 3027942.16
+    },
+    "HOPR": {
+      "quantity": 279353353.639,
+      "value": 2125178.26
+    },
+    "DAI": {
+      "quantity": 1745975.047,
+      "value": 1770147.6
+    },
+    "ETH": {
+      "quantity": 385.968,
+      "value": 539438.08
+    },
+    "BRLA": {
+      "quantity": 2722213.8419,
+      "value": 470055.74
+    },
+    "WBTC": {
+      "quantity": 5.5607,
+      "value": 245450.94
+    },
+    "GBPE": {
+      "quantity": 129031.2442,
+      "value": 140555.98
+    },
+    "PNK": {
+      "quantity": 25415974.0522,
+      "value": 136925.09
+    },
+    "BZZ": {
+      "quantity": 1018769.5589,
+      "value": 98921.83
+    },
+    "GHO": {
+      "quantity": 35236.0078,
+      "value": 35171.67
+    },
+    "USDT": {
+      "quantity": 27185.3954,
+      "value": 27153.26
+    },
+    "GRT": {
+      "quantity": 1050365,
+      "value": 14291.4
+    },
+    "OWL": {
+      "quantity": 1087933.3478,
+      "value": 8140.18
+    },
+    "ZCHF": {
+      "quantity": 4993.0947,
+      "value": 5853.7
+    },
+    "AAVE": {
+      "quantity": 57.1257,
+      "value": 4368.16
+    },
+    "GIV": {
+      "quantity": 16695220.0794,
+      "value": 2510.74
+    },
+    "BAL": {
+      "quantity": 6385.4926,
+      "value": 705.37
+    },
+    "UNCX": {
+      "quantity": 38.7324,
+      "value": 502.39
+    },
+    "ETH+": {
+      "quantity": 0.2555,
+      "value": 393.16
+    },
+    "LUSD": {
+      "quantity": 259.305,
+      "value": 259.33
+    },
+    "SOX": {
+      "quantity": 10,
+      "value": 229.85
+    },
+    "HOP": {
+      "quantity": 1105506.9987,
+      "value": 223.28
+    },
+    "LDO": {
+      "quantity": 1092.4392,
+      "value": 198.15
+    },
+    "AURA": {
+      "quantity": 9256.6965,
+      "value": 157.47
+    },
+    "RPL": {
+      "quantity": 121.7866,
+      "value": 124.0
+    },
+    "AZUR": {
+      "quantity": 1968214.1751,
+      "value": 109.09
+    },
+    "OSETH": {
+      "quantity": 0.0652,
+      "value": 97.22
+    },
+    "UNI": {
+      "quantity": 17.6241,
+      "value": 66.42
+    },
+    "SD": {
+      "quantity": 886.7213,
+      "value": 47.54
+    },
+    "SSV": {
+      "quantity": 9.74,
+      "value": 18.16
+    },
+    "HAUS": {
+      "quantity": 228.2275,
+      "value": 17.53
+    },
+    "AETHDAI": {
+      "quantity": 11.8506,
+      "value": 11.84
+    },
+    "ANKR": {
+      "quantity": 4681.7624,
+      "value": 11.75
+    },
+    "BAT": {
+      "quantity": 140,
+      "value": 8.54
+    },
+    "COMP": {
+      "quantity": 1.9215,
+      "value": 7.57
+    },
+    "PSP": {
+      "quantity": 7800,
+      "value": 7.31
+    },
+    "STAKE": {
+      "quantity": 296.382,
+      "value": 6.12
+    },
+    "AETHWETH": {
+      "quantity": 0.0036,
+      "value": 5.07
+    },
+    "LQTY": {
+      "quantity": 42.2129,
+      "value": 4.64
+    },
+    "NEXT": {
+      "quantity": 84210.5263,
+      "value": 3.0
+    },
+    "BANK": {
+      "quantity": 37422.03,
+      "value": 2.19
+    },
+    "OMG": {
+      "quantity": 62.245,
+      "value": 2.09
+    },
+    "FXS": {
+      "quantity": 9.3552,
+      "value": 1.49
+    },
+    "BOB": {
+      "quantity": 1.4118,
+      "value": 1.48
+    }
+  },
+  "nav_per_gno": 33.85,
+  "dao_gno_holdings": 1427652.47,
+  "ltd_gno_balance": 360411
+}
