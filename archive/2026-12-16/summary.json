@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-16T06:03:33.777941Z",
+  "totals": {
+    "zerion": 138508365.79,
+    "debank": 138762195.23
+  },
+  "assets": {
+    "GNO": {
+      "quantity": 1427783.6388,
+      "value": 99009257.35
+    },
+    "COW": {
+      "quantity": 81140275.7059,
+      "value": 6619539.58
+    },
+    "OSGNO": {
+      "quantity": 78287.8286,
+      "value": 6531339.19
+    },
+    "USDC": {
+      "quantity": 6383714.6626,
+      "value": 6371688.63
+    },
+    "EURE": {
+      "quantity": 5356330.1017,
+      "value": 5766655.24
+    },
+    "SAFE": {
+      "quantity": 97224886.2559,
+      "value": 5483238.07
+    },
+    "STETH": {
+      "quantity": 1722.5503,
+      "value": 3019759.9
+    },
+    "HOPR": {
+      "quantity": 279353353.639,
+      "value": 2152769.05
+    },
+    "DAI": {
+      "quantity": 1731657.829,
+      "value": 1761463.74
+    },
+    "ETH": {
+      "quantity": 405.5543,
+      "value": 569302.53
+    },
+    "BRLA": {
+      "quantity": 2708570.5053,
+      "value": 465668.14
+    },
+    "WBTC": {
+      "quantity": 5.5607,
+      "value": 248843.89
+    },
+    "GBPE": {
+      "quantity": 129031.2442,
+      "value": 141714.37
+    },
+    "PNK": {
+      "quantity": 25415974.0522,
+      "value": 138494.46
+    },
+    "BZZ": {
+      "quantity": 1018769.5589,
+      "value": 134167.33
+    },
+    "GHO": {
+      "quantity": 35254.3123,
+      "value": 35202.95
+    },
+    "USDT": {
+      "quantity": 27181.0776,
+      "value": 27154.14
+    },
+    "GRT": {
+      "quantity": 1050439.994,
+      "value": 14368.61
+    },
+    "ZCHF": {
+      "quantity": 4993.0947,
+      "value": 5754.48
+    },
+    "SWISE": {
+      "quantity": 1086356.7709,
+      "value": 3479.37
+    },
+    "OWL": {
+      "quantity": 1087933.3478,
+      "value": 2888.47
+    },
+    "GIV": {
+      "quantity": 16695220.0794,
+      "value": 2422.22
+    },
+    "BAL": {
+      "quantity": 6385.4926,
+      "value": 697.12
+    },
+    "UNCX": {
+      "quantity": 38.7324,
+      "value": 485.51
+    },
+    "ETH+": {
+      "quantity": 0.2555,
+      "value": 395.69
+    },
+    "LUSD": {
+      "quantity": 259.305,
+      "value": 259.57
+    },
+    "SOX": {
+      "quantity": 10,
+      "value": 232.28
+    },
+    "LDO": {
+      "quantity": 1092.4392,
+      "value": 202.26
+    },
+    "HOP": {
+      "quantity": 1105506.9987,
+      "value": 151.18
+    },
+    "AAVE": {
+      "quantity": 1.4517,
+      "value": 126.17
+    },
+    "RPL": {
+      "quantity": 121.7866,
+      "value": 125.35
+    },
+    "AZUR": {
+      "quantity": 1968214.1751,
+      "value": 106.68
+    },
+    "OSETH": {
+      "quantity": 0.0652,
+      "value": 98.67
+    },
+    "AURA": {
+      "quantity": 9256.6965,
+      "value": 89.19
+    },
+    "UNI": {
+      "quantity": 17.6241,
+      "value": 67.34
+    },
+    "SD": {
+      "quantity": 886.7213,
+      "value": 36.02
+    },
+    "SSV": {
+      "quantity": 9.74,
+      "value": 15.75
+    },
+    "OMG": {
+      "quantity": 511.0047,
+      "value": 15.68
+    },
+    "HAUS": {
+      "quantity": 228.2275,
+      "value": 15.1
+    },
+    "AETHDAI": {
+      "quantity": 11.8506,
+      "value": 11.85
+    },
+    "ANKR": {
+      "quantity": 4681.7624,
+      "value": 11.7
+    },
+    "BAT": {
+      "quantity": 140,
+      "value": 7.81
+    },
+    "PSP": {
+      "quantity": 7800,
+      "value": 7.39
+    },
+    "COMP": {
+      "quantity": 1.9215,
+      "value": 6.4
+    },
+    "STAKE": {
+      "quantity": 296.382,
+      "value": 6.19
+    },
+    "AETHWETH": {
+      "quantity": 0.0036,
+      "value": 5.1
+    },
+    "LQTY": {
+      "quantity": 42.2129,
+      "value": 4.69
+    },
+    "NEXT": {
+      "quantity": 84210.5263,
+      "value": 3.09
+    },
+    "FXS": {
+      "quantity": 9.3552,
+      "value": 2.85
+    },
+    "BANK": {
+      "quantity": 37422.03,
+      "value": 2.21
+    }
+  },
+  "nav_per_gno": 32.6,
+  "dao_gno_holdings": 1427783.64,
+  "ltd_gno_balance": 360411
+}
