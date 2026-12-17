@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T06:03:33.991704Z",
+  "totals": {
+    "zerion": 137623721.91,
+    "debank": 137772668.12
+  },
+  "assets": {
+    "GNO": {
+      "quantity": 1427830.5956,
+      "value": 98120113.44
+    },
+    "COW": {
+      "quantity": 81140275.7059,
+      "value": 6847423.76
+    },
+    "OSGNO": {
+      "quantity": 78288.1165,
+      "value": 6462165.34
+    },
+    "USDC": {
+      "quantity": 6408796.8972,
+      "value": 6396647.91
+    },
+    "EURE": {
+      "quantity": 5357112.6857,
+      "value": 5711059.18
+    },
+    "SAFE": {
+      "quantity": 97224886.2559,
+      "value": 5421092.83
+    },
+    "STETH": {
+      "quantity": 1733.6328,
+      "value": 3034733.64
+    },
+    "HOPR": {
+      "quantity": 279353353.639,
+      "value": 2112439.33
+    },
+    "DAI": {
+      "quantity": 1710747.4297,
+      "value": 1739618.45
+    },
+    "ETH": {
+      "quantity": 394.7978,
+      "value": 553198.44
+    },
+    "BRLA": {
+      "quantity": 2715308.7056,
+      "value": 467301.49
+    },
+    "WBTC": {
+      "quantity": 5.5607,
+      "value": 250657.41
+    },
+    "GBPE": {
+      "quantity": 129031.2442,
+      "value": 140997.71
+    },
+    "PNK": {
+      "quantity": 25415974.0522,
+      "value": 138813.84
+    },
+    "BZZ": {
+      "quantity": 1018769.5589,
+      "value": 133340.83
+    },
+    "GHO": {
+      "quantity": 35256.3506,
+      "value": 35208.14
+    },
+    "USDT": {
+      "quantity": 27181.0779,
+      "value": 27155.14
+    },
+    "GRT": {
+      "quantity": 1050439.994,
+      "value": 14637.12
+    },
+    "ZCHF": {
+      "quantity": 4993.0947,
+      "value": 5714.53
+    },
+    "OWL": {
+      "quantity": 1087933.3478,
+      "value": 2881.12
+    },
+    "SWISE": {
+      "quantity": 1086356.7709,
+      "value": 2816.6
+    },
+    "GIV": {
+      "quantity": 16695220.0794,
+      "value": 2490.2
+    },
+    "BAL": {
+      "quantity": 6385.4926,
+      "value": 704.45
+    },
+    "UNCX": {
+      "quantity": 38.7324,
+      "value": 484.15
+    },
+    "ETH+": {
+      "quantity": 0.2555,
+      "value": 395.07
+    },
+    "LUSD": {
+      "quantity": 259.305,
+      "value": 260.9
+    },
+    "SOX": {
+      "quantity": 10,
+      "value": 231.23
+    },
+    "LDO": {
+      "quantity": 1092.4392,
+      "value": 209.1
+    },
+    "HOP": {
+      "quantity": 1105506.9987,
+      "value": 151.07
+    },
+    "AAVE": {
+      "quantity": 1.4517,
+      "value": 131.36
+    },
+    "RPL": {
+      "quantity": 121.7866,
+      "value": 125.99
+    },
+    "AZUR": {
+      "quantity": 1968214.1751,
+      "value": 104.41
+    },
+    "OSETH": {
+      "quantity": 0.0652,
+      "value": 98.13
+    },
+    "AURA": {
+      "quantity": 9256.6965,
+      "value": 97.79
+    },
+    "UNI": {
+      "quantity": 17.6241,
+      "value": 69.66
+    },
+    "SD": {
+      "quantity": 886.7213,
+      "value": 33.78
+    },
+    "SSV": {
+      "quantity": 9.74,
+      "value": 15.87
+    },
+    "OMG": {
+      "quantity": 511.0047,
+      "value": 15.46
+    },
+    "HAUS": {
+      "quantity": 228.2275,
+      "value": 15.1
+    },
+    "AETHDAI": {
+      "quantity": 11.8506,
+      "value": 11.85
+    },
+    "ANKR": {
+      "quantity": 4681.7624,
+      "value": 11.67
+    },
+    "BAT": {
+      "quantity": 140,
+      "value": 8.33
+    },
+    "COMP": {
+      "quantity": 1.9215,
+      "value": 6.4
+    },
+    "STAKE": {
+      "quantity": 296.382,
+      "value": 6.12
+    },
+    "AETHWETH": {
+      "quantity": 0.0036,
+      "value": 5.07
+    },
+    "PSP": {
+      "quantity": 7800,
+      "value": 4.77
+    },
+    "LQTY": {
+      "quantity": 42.2129,
+      "value": 4.77
+    },
+    "NEXT": {
+      "quantity": 84210.5263,
+      "value": 3.09
+    },
+    "FXS": {
+      "quantity": 9.3552,
+      "value": 2.66
+    },
+    "BANK": {
+      "quantity": 37422.03,
+      "value": 2.2
+    }
+  },
+  "nav_per_gno": 32.6,
+  "dao_gno_holdings": 1427830.6,
+  "ltd_gno_balance": 360411
+}
