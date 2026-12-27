@@ -14,11 +14,11 @@
           "float": 0.2555416874086959,
           "numeric": "0.255541687408695914"
         },
-        "value": 440.0448547595994,
-        "price": 1722.00809669,
+        "value": 445.0117127205049,
+        "price": 1741.4446825999999,
         "changes": {
-          "absolute_1d": -3.2436412380880597,
-          "percent_1d": -0.7317224036657577
+          "absolute_1d": 4.68283529381506,
+          "percent_1d": 1.0634858474833253
         },
         "fungible_info": {
           "name": "ETHPlus",
@@ -84,11 +84,11 @@
           "float": 3217.6027875336576,
           "numeric": "3217.602787533657816042"
         },
-        "value": 389.6127584631515,
-        "price": 0.12108789810000001,
+        "value": 390.5531218616646,
+        "price": 0.12138015399999998,
         "changes": {
-          "absolute_1d": 2.8999806677253446,
-          "percent_1d": 0.7499055718452219
+          "absolute_1d": 0.33377255523998883,
+          "percent_1d": 0.08553459889502069
         },
         "fungible_info": {
           "name": "Balancer",
@@ -187,11 +187,11 @@
           "float": 5559.990016941198,
           "numeric": "5559.990016941198027271"
         },
-        "value": 112.5115337555838,
-        "price": 0.020235923700000002,
+        "value": 117.28828019485245,
+        "price": 0.0210950523,
         "changes": {
-          "absolute_1d": 2.4501024527984328,
-          "percent_1d": 2.2261226515018384
+          "absolute_1d": 4.630820609281031,
+          "percent_1d": 4.110531718286792
         },
         "fungible_info": {
           "name": "Aura",
@@ -278,11 +278,11 @@
           "float": 0.0588346457266733,
           "numeric": "0.058834645726673347"
         },
-        "value": 91.8030940643438,
-        "price": 1560.3577268201998,
+        "value": 92.80232968838087,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -0.6676041490397324,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 0.9992356240370555,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -604,11 +604,11 @@
           "float": 58.141591,
           "numeric": "58.141591"
         },
-        "value": 58.126532327930995,
-        "price": 0.999741,
+        "value": 58.124671797019,
+        "price": 0.999709,
         "changes": {
-          "absolute_1d": -0.0016279645480068439,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -0.0020349556849978967,
+          "percent_1d": -0.003500896229435835
         },
         "fungible_info": {
           "name": "USDC",
@@ -949,11 +949,11 @@
           "float": 886.7213145694598,
           "numeric": "886.721314569459736812"
         },
-        "value": 25.040833465899947,
-        "price": 0.028239801000000002,
+        "value": 22.90261257511115,
+        "price": 0.0258284223,
         "changes": {
-          "absolute_1d": -6.453962072355971,
-          "percent_1d": -20.492154218040593
+          "absolute_1d": -2.1652235942764584,
+          "percent_1d": -8.637457096997425
         },
         "fungible_info": {
           "name": "Stader",
@@ -1047,11 +1047,11 @@
           "float": 9.74,
           "numeric": "9.740000000000000000"
         },
-        "value": 17.288593831264,
-        "price": 1.7750096335999999,
+        "value": 17.155214173864,
+        "price": 1.7613156236,
         "changes": {
-          "absolute_1d": 0.055216036624003095,
-          "percent_1d": 0.32040170697804626
+          "absolute_1d": -0.12161992716999848,
+          "percent_1d": -0.7039479945154969
         },
         "fungible_info": {
           "name": "SSV Token",
@@ -1112,11 +1112,11 @@
           "float": 5.5067682744126465,
           "numeric": "5.506768274412646669"
         },
-        "value": 5.502134240801436,
-        "price": 0.9991584840000001,
+        "value": 5.505518072811307,
+        "price": 0.99977297,
         "changes": {
-          "absolute_1d": 0.0004824920226687013,
-          "percent_1d": 0.00876994845731005
+          "absolute_1d": -0.005955099060090063,
+          "percent_1d": -0.10804913449424802
         },
         "fungible_info": {
           "name": "xDAI",
@@ -1177,11 +1177,11 @@
           "float": 9.355248210785343,
           "numeric": "9.355248210785342311"
         },
-        "value": 3.426495017350968,
-        "price": 0.3662644689,
+        "value": 3.358947310274911,
+        "price": 0.35904416799999994,
         "changes": {
-          "absolute_1d": 0.04336596213287658,
-          "percent_1d": 1.281829969388526
+          "absolute_1d": -0.06696355415147748,
+          "percent_1d": -1.9546204440636927
         },
         "fungible_info": {
           "name": "Frax Share",
@@ -1282,11 +1282,11 @@
           "float": 1.4118267935665123,
           "numeric": "1.411826793566512400"
         },
-        "value": 1.4124820605007298,
-        "price": 1.0004641269999999,
+        "value": 1.4109529155596465,
+        "price": 0.9993810303,
         "changes": {
-          "absolute_1d": 0.0014120893933500245,
-          "percent_1d": 0.10007224462738051
+          "absolute_1d": -0.0003079115174469127,
+          "percent_1d": -0.021818186372013493
         },
         "fungible_info": {
           "name": "BOB",
@@ -1367,11 +1367,11 @@
           "float": 12.137030059041294,
           "numeric": "12.137030059041293092"
         },
-        "value": 1.111715464641013,
-        "price": 0.09159699360000001,
+        "value": 1.099010766266862,
+        "price": 0.090550222,
         "changes": {
-          "absolute_1d": -0.057693984091967465,
-          "percent_1d": -4.933599959746959
+          "absolute_1d": -0.012241531101552683,
+          "percent_1d": -1.1015978217135847
         },
         "fungible_info": {
           "name": "Convex FXS",
@@ -1432,11 +1432,11 @@
           "float": 0.7410601254814169,
           "numeric": "0.741060125481416893"
         },
-        "value": 0.8568971485947815,
-        "price": 1.1563125840000001,
+        "value": 0.858605993745637,
+        "price": 1.1586185307,
         "changes": {
-          "absolute_1d": -0.0009817097674497122,
-          "percent_1d": -0.11443454491044669
+          "absolute_1d": 0.0006063279840677893,
+          "percent_1d": 0.07066762473963983
         },
         "fungible_info": {
           "name": "Frankencoin",
@@ -1538,8 +1538,8 @@
         "value": 0.7951138892317472,
         "price": 1,
         "changes": {
-          "absolute_1d": 0,
-          "percent_1d": 0
+          "absolute_1d": 8.825764170472539e-05,
+          "percent_1d": 0.011101232236776504
         },
         "fungible_info": {
           "name": "Dai Stablecoin",
@@ -1701,11 +1701,11 @@
           "float": 714.3237631969483,
           "numeric": "714.323763196948292237"
         },
-        "value": 0.2631528602061598,
-        "price": 0.0003683943804815089,
+        "value": 0.26475426669959035,
+        "price": 0.0003706362301523969,
         "changes": {
-          "absolute_1d": -0.003435140552245086,
-          "percent_1d": -1.2885578279864807
+          "absolute_1d": 0.0016296962976151685,
+          "percent_1d": 0.619363024564934
         },
         "fungible_info": {
           "name": "SAITABIT",
@@ -1766,11 +1766,11 @@
           "float": 0.01,
           "numeric": "0.010000000000000000"
         },
-        "value": 0.17343809229300003,
-        "price": 17.343809229300003,
+        "value": 0.177410172968,
+        "price": 17.7410172968,
         "changes": {
-          "absolute_1d": -0.0013439642969999832,
-          "percent_1d": -0.7689372257202676
+          "absolute_1d": 0.0040498949849999966,
+          "percent_1d": 2.336114727156313
         },
         "fungible_info": {
           "name": "CANA Holdings California Carbon Credits",
@@ -1831,11 +1831,11 @@
           "float": 32.28819597705316,
           "numeric": "32.288195977053155589"
         },
-        "value": 0.09621885952863399,
-        "price": 0.0029800011000000004,
+        "value": 0.09679419966392948,
+        "price": 0.0029978199999999996,
         "changes": {
-          "absolute_1d": -0.0032839323194185227,
-          "percent_1d": -3.3003418883294278
+          "absolute_1d": 2.074193709565575e-05,
+          "percent_1d": 0.021433497968215143
         },
         "fungible_info": {
           "name": "Asymmetry Finance Token",
@@ -1901,11 +1901,11 @@
           "float": 5,
           "numeric": "5.000000000000000000"
         },
-        "value": 0.063690024,
-        "price": 0.0127380048,
+        "value": 0.064363224,
+        "price": 0.0128726448,
         "changes": {
-          "absolute_1d": -0.0004598160000000018,
-          "percent_1d": -0.7167843286904563
+          "absolute_1d": 0.0007352159999999969,
+          "percent_1d": 1.1554911478605323
         },
         "fungible_info": {
           "name": "Soli Coin",
@@ -1962,16 +1962,16 @@
         "name": "Spark Lending",
         "position_type": "loan",
         "quantity": {
-          "int": "13948552249910930",
+          "int": "13950330363762988",
           "decimals": 18,
-          "float": 0.0139485522499109,
-          "numeric": "0.013948552249910930"
+          "float": 0.013950330363763,
+          "numeric": "0.013950330363762988"
         },
-        "value": 0.01394855224991093,
+        "value": 0.013950330363762989,
         "price": 1,
         "changes": {
-          "absolute_1d": 0,
-          "percent_1d": 0
+          "absolute_1d": 1.5484866703781297e-06,
+          "percent_1d": 0.011101232236776504
         },
         "fungible_info": {
           "name": "Dai Stablecoin",
@@ -2085,10 +2085,10 @@
             ]
           },
           "quantity": {
-            "int": "13948552249910930",
+            "int": "13950330363762988",
             "decimals": 18,
-            "float": 0.0139485522499109,
-            "numeric": "0.013948552249910930"
+            "float": 0.013950330363763,
+            "numeric": "0.013950330363762988"
           }
         }
       },
@@ -2136,11 +2136,11 @@
           "float": 0.009083,
           "numeric": "0.009083"
         },
-        "value": 0.009077859022000001,
-        "price": 0.999434,
+        "value": 0.009076832643,
+        "price": 0.999321,
         "changes": {
-          "absolute_1d": -7.538889999995219e-07,
-          "percent_1d": -0.00830401083722343
+          "absolute_1d": -7.902210000000631e-07,
+          "percent_1d": -0.008705153450838665
         },
         "fungible_info": {
           "name": "Tether USD",
@@ -2406,11 +2406,11 @@
           "float": 5.4661065821e-06,
           "numeric": "0.000005466106582064"
         },
-        "value": 0.008528274150402075,
-        "price": 1560.2100000000003,
+        "value": 0.008624422965180577,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -6.608522857715071e-05,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 9.166660738121196e-05,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -2649,11 +2649,11 @@
           "float": 0.0077524,
           "numeric": "0.007752400000000000"
         },
-        "value": 0.007750740986399999,
-        "price": 0.999786,
+        "value": 0.007750965806,
+        "price": 0.999815,
         "changes": {
-          "absolute_1d": -9.612976000000426e-07,
-          "percent_1d": -0.012401116100446696
+          "absolute_1d": 7.132208000000875e-07,
+          "percent_1d": 0.009202549106102076
         },
         "fungible_info": {
           "name": "USDS",
@@ -2727,16 +2727,16 @@
         "name": "StakeWise Lending",
         "position_type": "loan",
         "quantity": {
-          "int": "4535118737204",
+          "int": "4535135431574",
           "decimals": 18,
-          "float": 4.5351187372e-06,
-          "numeric": "0.000004535118737204"
+          "float": 4.5351354316e-06,
+          "numeric": "0.000004535135431574"
         },
-        "value": 0.007651584791343022,
-        "price": 1687.1851068800001,
+        "value": 0.007736581628210886,
+        "price": 1705.9207481100002,
         "changes": {
-          "absolute_1d": -6.281897958706345e-05,
-          "percent_1d": -0.814307643887946
+          "absolute_1d": 8.070186230874944e-05,
+          "percent_1d": 1.054116114364545
         },
         "fungible_info": {
           "name": "Staked ETH",
@@ -2813,16 +2813,16 @@
         "name": "Curve DAI/USDC/USDT Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "4766",
+          "int": "5341",
           "decimals": 6,
-          "float": 0.004766,
-          "numeric": "0.004766"
+          "float": 0.005341,
+          "numeric": "0.005341"
         },
-        "value": 0.0047633024440000005,
-        "price": 0.999434,
+        "value": 0.005337373461000001,
+        "price": 0.999321,
         "changes": {
-          "absolute_1d": -3.955779999996814e-07,
-          "percent_1d": -0.00830401083722343
+          "absolute_1d": -4.646669999998701e-07,
+          "percent_1d": -0.008705153450838665
         },
         "fungible_info": {
           "name": "Tether USD",
@@ -3080,76 +3080,6 @@
     },
     {
       "type": "positions",
-      "id": "0xb30fe1cf884b48a22a50d22a9282004f2c5e9406-ethereum-asset-asset",
-      "attributes": {
-        "parent": null,
-        "protocol": null,
-        "name": "Asset",
-        "position_type": "wallet",
-        "quantity": {
-          "int": "1000000000000000000",
-          "decimals": 18,
-          "float": 1,
-          "numeric": "1.000000000000000000"
-        },
-        "value": 0.0036040851000000004,
-        "price": 0.0036040851000000004,
-        "changes": {
-          "absolute_1d": 0.0003022551000000009,
-          "percent_1d": 9.154169051707717
-        },
-        "fungible_info": {
-          "name": "Grove",
-          "symbol": "GROVE",
-          "icon": {
-            "url": "https://cdn.zerion.io/40874c19-4be4-49ac-be07-58f4c748eef0.png"
-          },
-          "flags": {
-            "verified": true
-          },
-          "implementations": [
-            {
-              "chain_id": "ethereum",
-              "address": "0xb30fe1cf884b48a22a50d22a9282004f2c5e9406",
-              "decimals": 18
-            },
-            {
-              "chain_id": "mantle",
-              "address": "0x1d225296cd421aa65b2b9a68a971d7bf912fc5f1",
-              "decimals": 18
-            }
-          ]
-        },
-        "flags": {
-          "displayable": true,
-          "is_trash": false
-        },
-        "updated_at": "2026-12-25T20:21:23Z",
-        "updated_at_block": 26709718
-      },
-      "relationships": {
-        "chain": {
-          "links": {
-            "related": "https://api.zerion.io/v1/chains/ethereum"
-          },
-          "data": {
-            "type": "chains",
-            "id": "ethereum"
-          }
-        },
-        "fungible": {
-          "links": {
-            "related": "https://api.zerion.io/v1/fungibles/40874c19-4be4-49ac-be07-58f4c748eef0?currency=usd"
-          },
-          "data": {
-            "type": "fungibles",
-            "id": "40874c19-4be4-49ac-be07-58f4c748eef0"
-          }
-        }
-      }
-    },
-    {
-      "type": "positions",
       "id": "0x5f98805a4e8be255a32880fdec7f6728c6568ba0-ethereum-asset-asset",
       "attributes": {
         "parent": null,
@@ -3162,11 +3092,11 @@
           "float": 0.0034408085959118,
           "numeric": "0.003440808595911791"
         },
-        "value": 0.0034993002053001535,
-        "price": 1.016999379,
+        "value": 0.0035233931217927834,
+        "price": 1.0240014879,
         "changes": {
-          "absolute_1d": -3.0768033900650544e-05,
-          "percent_1d": -0.8715988421690191
+          "absolute_1d": 2.0991188917338522e-05,
+          "percent_1d": 0.5993369498886958
         },
         "fungible_info": {
           "name": "LUSD Stablecoin",
@@ -3240,6 +3170,76 @@
     },
     {
       "type": "positions",
+      "id": "0xb30fe1cf884b48a22a50d22a9282004f2c5e9406-ethereum-asset-asset",
+      "attributes": {
+        "parent": null,
+        "protocol": null,
+        "name": "Asset",
+        "position_type": "wallet",
+        "quantity": {
+          "int": "1000000000000000000",
+          "decimals": 18,
+          "float": 1,
+          "numeric": "1.000000000000000000"
+        },
+        "value": 0.0033449148,
+        "price": 0.0033449148,
+        "changes": {
+          "absolute_1d": -0.0002610644999999998,
+          "percent_1d": -7.239767016965404
+        },
+        "fungible_info": {
+          "name": "Grove",
+          "symbol": "GROVE",
+          "icon": {
+            "url": "https://cdn.zerion.io/40874c19-4be4-49ac-be07-58f4c748eef0.png"
+          },
+          "flags": {
+            "verified": true
+          },
+          "implementations": [
+            {
+              "chain_id": "ethereum",
+              "address": "0xb30fe1cf884b48a22a50d22a9282004f2c5e9406",
+              "decimals": 18
+            },
+            {
+              "chain_id": "mantle",
+              "address": "0x1d225296cd421aa65b2b9a68a971d7bf912fc5f1",
+              "decimals": 18
+            }
+          ]
+        },
+        "flags": {
+          "displayable": true,
+          "is_trash": false
+        },
+        "updated_at": "2026-12-25T20:21:23Z",
+        "updated_at_block": 26709718
+      },
+      "relationships": {
+        "chain": {
+          "links": {
+            "related": "https://api.zerion.io/v1/chains/ethereum"
+          },
+          "data": {
+            "type": "chains",
+            "id": "ethereum"
+          }
+        },
+        "fungible": {
+          "links": {
+            "related": "https://api.zerion.io/v1/fungibles/40874c19-4be4-49ac-be07-58f4c748eef0?currency=usd"
+          },
+          "data": {
+            "type": "fungibles",
+            "id": "40874c19-4be4-49ac-be07-58f4c748eef0"
+          }
+        }
+      }
+    },
+    {
+      "type": "positions",
       "id": "0x6b175474e89094c44da98b954eedeac495271d0f-ethereum-curve dai/usdc/usdt pool-deposit",
       "attributes": {
         "parent": null,
@@ -3250,16 +3250,16 @@
         "name": "Curve DAI/USDC/USDT Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "1607216012207221",
+          "int": "1317516542592479",
           "decimals": 18,
-          "float": 0.0016072160122072,
-          "numeric": "0.001607216012207221"
+          "float": 0.0013175165425925,
+          "numeric": "0.001317516542592479"
         },
-        "value": 0.001607216012207221,
+        "value": 0.001317516542592479,
         "price": 1,
         "changes": {
-          "absolute_1d": 0,
-          "percent_1d": 0
+          "absolute_1d": 1.462443362278132e-07,
+          "percent_1d": 0.011101232236776504
         },
         "fungible_info": {
           "name": "Dai Stablecoin",
@@ -3426,16 +3426,16 @@
         "name": "Curve DAI/USDC/USDT Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "1602",
+          "int": "1317",
           "decimals": 6,
-          "float": 0.001602,
-          "numeric": "0.001602"
+          "float": 0.001317,
+          "numeric": "0.001317"
         },
-        "value": 0.0016015850819999999,
-        "price": 0.999741,
+        "value": 0.001316616753,
+        "price": 0.999709,
         "changes": {
-          "absolute_1d": -4.485600000009131e-08,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -4.6094999999911e-08,
+          "percent_1d": -0.003500896229435835
         },
         "fungible_info": {
           "name": "USDC",
@@ -3780,11 +3780,11 @@
           "float": 1,
           "numeric": "1.00000000"
         },
-        "value": 0.0004215796634700001,
-        "price": 0.0004215796634700001,
+        "value": 0.00040560405308999995,
+        "price": 0.00040560405308999995,
         "changes": {
-          "absolute_1d": 2.314862370000068e-06,
-          "percent_1d": 0.5521241859385073
+          "absolute_1d": -1.6546850840000005e-05,
+          "percent_1d": -3.91965306385883
         },
         "fungible_info": {
           "name": "HEX",
@@ -3848,16 +3848,16 @@
         "name": "Aave V2 Yield: DAI Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "294186550625259",
+          "int": "294186551464104",
           "decimals": 18,
-          "float": 0.0002941865506253,
-          "numeric": "0.000294186550625259"
+          "float": 0.0002941865514641,
+          "numeric": "0.000294186551464104"
         },
-        "value": 0.000294186550625259,
+        "value": 0.000294186551464104,
         "price": 1,
         "changes": {
-          "absolute_1d": 0,
-          "percent_1d": 0
+          "absolute_1d": 3.2654707212505154e-08,
+          "percent_1d": 0.011101232236776504
         },
         "fungible_info": {
           "name": "Dai Stablecoin",
@@ -4022,11 +4022,11 @@
           "float": 2.80078422e-08,
           "numeric": "0.000000028007842212"
         },
-        "value": 5.475042438189725e-05,
-        "price": 1954.82479398,
+        "value": 5.5339843220312523e-05,
+        "price": 1975.86957258,
         "changes": {
-          "absolute_1d": -4.0020785018924526e-07,
-          "percent_1d": -0.7256632136238839
+          "absolute_1d": 5.894188384152687e-07,
+          "percent_1d": 1.0765557437581341
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -4193,11 +4193,11 @@
           "float": 176.362869838296,
           "numeric": "176.362869838296009413"
         },
-        "value": 4.714775162586087e-09,
-        "price": 2.673337742184044e-11,
+        "value": 4.764955113517407e-09,
+        "price": 2.701790415344403e-11,
         "changes": {
-          "absolute_1d": -3.820854790396772e-11,
-          "percent_1d": -0.80388552183841
+          "absolute_1d": 5.31413480967179e-11,
+          "percent_1d": 1.1278320991104263
         },
         "fungible_info": {
           "name": "BigMouthFrog",
@@ -4366,11 +4366,11 @@
           "float": 0,
           "numeric": "0.000000000000000007"
         },
-        "value": 5.755002985239898e-15,
-        "price": 822.1432836056998,
+        "value": 5.815427511948599e-15,
+        "price": 830.7753588497999,
         "changes": {
-          "absolute_1d": -4.1548774619100364e-17,
-          "percent_1d": -0.7167843286904563
+          "absolute_1d": 6.602826561029941e-17,
+          "percent_1d": 1.1484376502875815
         },
         "fungible_info": {
           "name": "Backed CSPX Core S&P 500",
@@ -4469,11 +4469,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 1.5603577268201999e-15,
-        "price": 1560.3577268201998,
+        "value": 1.577341522876e-15,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -1.1347126183799978e-17,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 1.6983796055799838e-17,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -4793,11 +4793,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 1.5588503237913004e-15,
-        "price": 1558.8503237913003,
+        "value": 1.5768072009059998e-15,
+        "price": 1576.8072009059997,
         "changes": {
-          "absolute_1d": -1.2555304799699547e-17,
-          "percent_1d": -0.7989856069789747
+          "absolute_1d": 1.68148331572999e-17,
+          "percent_1d": 1.0778791938300447
         },
         "fungible_info": {
           "name": "Lido Staked ETH",
@@ -4896,11 +4896,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 1.5588503237913004e-15,
-        "price": 1558.8503237913003,
+        "value": 1.5768072009059998e-15,
+        "price": 1576.8072009059997,
         "changes": {
-          "absolute_1d": -1.2555304799699547e-17,
-          "percent_1d": -0.7989856069789747
+          "absolute_1d": 1.68148331572999e-17,
+          "percent_1d": 1.0778791938300447
         },
         "fungible_info": {
           "name": "Lido Staked ETH",
@@ -4923,8 +4923,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-25T20:21:23Z",
-        "updated_at_block": 26709718
+        "updated_at": "2026-12-26T20:25:47Z",
+        "updated_at_block": 26716894
       },
       "relationships": {
         "chain": {
@@ -6098,16 +6098,16 @@
         "name": "Asset",
         "position_type": "wallet",
         "quantity": {
-          "int": "553535219969000728",
+          "int": "553569661032492901",
           "decimals": 18,
-          "float": 0.5535352199690007,
-          "numeric": "0.553535219969000728"
+          "float": 0.5535696610324929,
+          "numeric": "0.553569661032492901"
         },
-        "value": 862.8785568785653,
-        "price": 1558.8503237913003,
+        "value": 872.8726277191282,
+        "price": 1576.8072009059997,
         "changes": {
-          "absolute_1d": -6.949803404079603,
-          "percent_1d": -0.7989856069789747
+          "absolute_1d": 9.308181491204436,
+          "percent_1d": 1.0778791938300447
         },
         "fungible_info": {
           "name": "Lido Staked ETH",
@@ -6130,8 +6130,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T05:58:59Z",
-        "updated_at_block": 26712590
+        "updated_at": "2026-12-27T05:58:47Z",
+        "updated_at_block": 26719734
       },
       "relationships": {
         "chain": {
@@ -6166,16 +6166,16 @@
         "name": "StakeWise osETH Pool",
         "position_type": "staked",
         "quantity": {
-          "int": "65244652891957757",
+          "int": "65254174787846414",
           "decimals": 18,
-          "float": 0.0652446528919578,
-          "numeric": "0.065244652891957757"
+          "float": 0.0652541747878464,
+          "numeric": "0.065254174787846414"
         },
-        "value": 110.07980666286626,
-        "price": 1687.1851068800001,
+        "value": 111.31845067138366,
+        "price": 1705.9207481100002,
         "changes": {
-          "absolute_1d": -0.9037475655404421,
-          "percent_1d": -0.814307643887946
+          "absolute_1d": 1.1611854834888788,
+          "percent_1d": 1.054116114364545
         },
         "fungible_info": {
           "name": "Staked ETH",
@@ -6252,16 +6252,16 @@
         "name": "Kelp DAO Yield: ETH Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "43918406575584",
+          "int": "43920981273613",
           "decimals": 18,
-          "float": 4.39184065756e-05,
-          "numeric": "0.000043918406575584"
+          "float": 4.39209812736e-05,
+          "numeric": "0.000043920981273613"
         },
-        "value": 0.06852193712329192,
-        "price": 1560.2100000000003,
+        "value": 0.06929852425350658,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -0.0005309735354987882,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 0.0007365548559584711,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -6613,16 +6613,16 @@
         "name": "Stader ETH Pool",
         "position_type": "staked",
         "quantity": {
-          "int": "15541385887228",
+          "int": "15543169852625",
           "decimals": 18,
-          "float": 1.55413858872e-05,
-          "numeric": "0.000015541385887228"
+          "float": 1.55431698526e-05,
+          "numeric": "0.000015543169852625"
         },
-        "value": 0.024247825675112,
-        "price": 1560.2100000000003,
+        "value": 0.02452401339347172,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -0.0001878953553765758,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 0.0002606589584285175,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -6889,11 +6889,11 @@
           "float": 4.5490353167e-06,
           "numeric": "0.000004549035316651"
         },
-        "value": 0.007097450391392058,
-        "price": 1560.2100000000003,
+        "value": 0.007177467922611946,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -5.499783697830805e-05,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 7.62873222602354e-05,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -7130,16 +7130,16 @@
         "name": "StakeWise Lending",
         "position_type": "loan",
         "quantity": {
-          "int": "3777976845224",
+          "int": "3777991269538",
           "decimals": 18,
-          "float": 3.7779768452e-06,
-          "numeric": "0.000003777976845224"
+          "float": 3.7779912695e-06,
+          "numeric": "0.000003777991269538"
         },
-        "value": 0.00637414626739942,
-        "price": 1687.1851068800001,
+        "value": 0.006444953692883314,
+        "price": 1705.9207481100002,
         "changes": {
-          "absolute_1d": -5.2331298048183435e-05,
-          "percent_1d": -0.814307643887946
+          "absolute_1d": 6.722862764256977e-05,
+          "percent_1d": 1.054116114364545
         },
         "fungible_info": {
           "name": "Staked ETH",
@@ -7216,16 +7216,16 @@
         "name": "StakeWise Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "455815096653",
+          "int": "455861763827",
           "decimals": 18,
-          "float": 4.558150967e-07,
-          "numeric": "0.000000455815096653"
+          "float": 4.558617638e-07,
+          "numeric": "0.000000455861763827"
         },
-        "value": 0.0007111672719489773,
-        "price": 1560.2100000000003,
+        "value": 0.0007192586909662405,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -5.510804518534494e-06,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 7.644801779378685e-06,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -7462,16 +7462,16 @@
         "name": "StakeWise Lending",
         "position_type": "loan",
         "quantity": {
-          "int": "419774710652",
+          "int": "419776453380",
           "decimals": 18,
-          "float": 4.197747107e-07,
-          "numeric": "0.000000419774710652"
+          "float": 4.197764534e-07,
+          "numeric": "0.000000419776453380"
         },
-        "value": 0.0007082376400569158,
-        "price": 1687.1851068800001,
+        "value": 0.0007161053613889722,
+        "price": 1705.9207481100002,
         "changes": {
-          "absolute_1d": -5.814581824129059e-06,
-          "percent_1d": -0.814307643887946
+          "absolute_1d": 7.469841210314262e-06,
+          "percent_1d": 1.054116114364545
         },
         "fungible_info": {
           "name": "Staked ETH",
@@ -7550,11 +7550,11 @@
           "float": 1,
           "numeric": "1.00000000"
         },
-        "value": 0.0004215796634700001,
-        "price": 0.0004215796634700001,
+        "value": 0.00040560405308999995,
+        "price": 0.00040560405308999995,
         "changes": {
-          "absolute_1d": 2.314862370000068e-06,
-          "percent_1d": 0.5521241859385073
+          "absolute_1d": -1.6546850840000005e-05,
+          "percent_1d": -3.91965306385883
         },
         "fungible_info": {
           "name": "HEX",
@@ -7620,11 +7620,11 @@
           "float": 0.0001,
           "numeric": "0.000100000000000000"
         },
-        "value": 9.977847264e-05,
-        "price": 0.9977847264,
+        "value": 9.979585000000001e-05,
+        "price": 0.9979585,
         "changes": {
-          "absolute_1d": -6.886655999998573e-08,
-          "percent_1d": -0.0689718529825245
+          "absolute_1d": -3.8262619999980996e-08,
+          "percent_1d": -0.038326198326243954
         },
         "fungible_info": {
           "name": "Usual USD",
@@ -7703,11 +7703,11 @@
           "float": 5.2146907e-08,
           "numeric": "0.000000052146906963"
         },
-        "value": 8.136012571274225e-05,
-        "price": 1560.2100000000003,
+        "value": 8.227738980622138e-05,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -6.304561051826335e-07,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 8.745036297694856e-07,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -7944,16 +7944,16 @@
         "name": "StakeWise Lending",
         "position_type": "loan",
         "quantity": {
-          "int": "47932586196",
+          "int": "47932878486",
           "decimals": 18,
-          "float": 4.79325862e-08,
-          "numeric": "0.000000047932586196"
+          "float": 4.79328785e-08,
+          "numeric": "0.000000047932878486"
         },
-        "value": 8.087114556413307e-05,
-        "price": 1687.1851068800001,
+        "value": 8.176969192590285e-05,
+        "price": 1705.9207481100002,
         "changes": {
-          "absolute_1d": -6.639464870236478e-07,
-          "percent_1d": -0.814307643887946
+          "absolute_1d": 8.529563489345719e-07,
+          "percent_1d": 1.054116114364545
         },
         "fungible_info": {
           "name": "Staked ETH",
@@ -8035,11 +8035,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 1.5602100000000004e-15,
-        "price": 1560.2100000000003,
+        "value": 1.5778e-15,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -1.2089999999999374e-17,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 1.676999999999968e-17,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -8281,11 +8281,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 1.5602100000000004e-15,
-        "price": 1560.2100000000003,
+        "value": 1.5778e-15,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -1.2089999999999374e-17,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 1.676999999999968e-17,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -8521,16 +8521,16 @@
         "name": "Asset",
         "position_type": "wallet",
         "quantity": {
-          "int": "7613792249038665709",
+          "int": "7614265980596849203",
           "decimals": 18,
-          "float": 7.613792249038665,
-          "numeric": "7.613792249038665709"
+          "float": 7.61426598059685,
+          "numeric": "7.614265980596849203"
         },
-        "value": 11868.762512693616,
-        "price": 1558.8503237913003,
+        "value": 12006.229427818695,
+        "price": 1576.8072009059997,
         "changes": {
-          "absolute_1d": -95.593482368271,
-          "percent_1d": -0.7989856069789747
+          "absolute_1d": 128.03261207904143,
+          "percent_1d": 1.0778791938300447
         },
         "fungible_info": {
           "name": "Lido Staked ETH",
@@ -8553,8 +8553,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T05:58:59Z",
-        "updated_at_block": 26712590
+        "updated_at": "2026-12-27T05:58:47Z",
+        "updated_at_block": 26719734
       },
       "relationships": {
         "chain": {
@@ -8591,11 +8591,11 @@
           "float": 0.04,
           "numeric": "0.040000000000000000"
         },
-        "value": 1.146756196296,
-        "price": 28.668904907399998,
+        "value": 1.1547611497080001,
+        "price": 28.869028742700003,
         "changes": {
-          "absolute_1d": -0.007113264984000001,
-          "percent_1d": -0.6164705127137293
+          "absolute_1d": 0.007203663456000209,
+          "percent_1d": 0.627738788017318
         },
         "fungible_info": {
           "name": "Kohenoor",
@@ -8659,8 +8659,8 @@
         "value": 0.7946336860960512,
         "price": 1,
         "changes": {
-          "absolute_1d": 0,
-          "percent_1d": 0
+          "absolute_1d": 8.820433915668335e-05,
+          "percent_1d": 0.011101232236776504
         },
         "fungible_info": {
           "name": "Dai Stablecoin",
@@ -8784,16 +8784,16 @@
         "name": "Stader ETH Pool",
         "position_type": "staked",
         "quantity": {
-          "int": "49334844545689",
+          "int": "49340866656821",
           "decimals": 18,
-          "float": 4.93348445457e-05,
-          "numeric": "0.000049334844545689"
+          "float": 4.93408666568e-05,
+          "numeric": "0.000049340866656821"
         },
-        "value": 0.07701317238115689,
-        "price": 1561.03,
+        "value": 0.07785001941113216,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -0.0005560036980298971,
-          "percent_1d": -0.7167843286904341
+          "absolute_1d": 0.000827446333834872,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -9054,16 +9054,16 @@
         "name": "MEV Capital wETH",
         "position_type": "deposit",
         "quantity": {
-          "int": "2567414316506",
+          "int": "2567515156719",
           "decimals": 18,
-          "float": 2.5674143165e-06,
-          "numeric": "0.000002567414316506"
+          "float": 2.5675151567e-06,
+          "numeric": "0.000002567515156719"
         },
-        "value": 0.004006084766708939,
-        "price": 1560.3577268201998,
+        "value": 0.0040498482673063585,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -2.9132774215488016e-05,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 4.3606153791890534e-05,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -9306,8 +9306,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T05:58:59Z",
-        "updated_at_block": 26712590,
+        "updated_at": "2026-12-27T05:58:47Z",
+        "updated_at_block": 26719734,
         "application_metadata": {
           "name": "Morpho",
           "icon": {
@@ -9380,11 +9380,11 @@
           "float": 1,
           "numeric": "1.00000000"
         },
-        "value": 0.0004215796634700001,
-        "price": 0.0004215796634700001,
+        "value": 0.00040560405308999995,
+        "price": 0.00040560405308999995,
         "changes": {
-          "absolute_1d": 2.314862370000068e-06,
-          "percent_1d": 0.5521241859385073
+          "absolute_1d": -1.6546850840000005e-05,
+          "percent_1d": -3.91965306385883
         },
         "fungible_info": {
           "name": "HEX",
@@ -9452,11 +9452,11 @@
           "float": 829409.6606331867,
           "numeric": "829409.660633186645180107"
         },
-        "value": 56415859.57162772,
-        "price": 68.0192940224,
+        "value": 55695352.94329881,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -452861.5079054013,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -567603.4259691834,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -9527,11 +9527,11 @@
           "float": 421403.2483808971,
           "numeric": "421403.248380897079254518"
         },
-        "value": 28663551.453614697,
-        "price": 68.0192940224,
+        "value": 28297479.236146215,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -230088.1211732179,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -288385.7505505048,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -9602,11 +9602,11 @@
           "float": 62405035.34950571,
           "numeric": "62405035.349505705680496440"
         },
-        "value": 7163709.705347772,
-        "price": 0.11479377690000002,
+        "value": 6848397.811400972,
+        "price": 0.1097411094,
         "changes": {
-          "absolute_1d": 128546.06670978013,
-          "percent_1d": 1.8271936988613735
+          "absolute_1d": -317367.7903933674,
+          "percent_1d": -4.428944624059394
         },
         "fungible_info": {
           "name": "CoW Protocol",
@@ -9692,11 +9692,11 @@
           "float": 94246431.27145474,
           "numeric": "94246431.271454738128915727"
         },
-        "value": 5340510.689858747,
-        "price": 0.056665389,
+        "value": 5176317.290444125,
+        "price": 0.054923217999999996,
         "changes": {
-          "absolute_1d": -53374.67566839326,
-          "percent_1d": -0.9895404156995302
+          "absolute_1d": -165664.6144806994,
+          "percent_1d": -3.101182621527998
         },
         "fungible_info": {
           "name": "Safe Token",
@@ -9767,11 +9767,11 @@
           "float": 59171.041735110346,
           "numeric": "59171.041735110342582422"
         },
-        "value": 5017120.01207076,
-        "price": 84.79012477980001,
+        "value": 4842167.733410428,
+        "price": 81.833403493,
         "changes": {
-          "absolute_1d": -39849.80989259295,
-          "percent_1d": -0.7880175539018985
+          "absolute_1d": -173665.7634095624,
+          "percent_1d": -3.462351043344347
         },
         "fungible_info": {
           "name": "Staked GNO",
@@ -9832,11 +9832,11 @@
           "float": 275739459.3971578,
           "numeric": "275739459.397157811800000000"
         },
-        "value": 2039136.9793723505,
-        "price": 0.007395158400000001,
+        "value": 1979530.8216176014,
+        "price": 0.007178989999999999,
         "changes": {
-          "absolute_1d": 79512.89228646713,
-          "percent_1d": 4.0575584271731024
+          "absolute_1d": -60743.25213741092,
+          "percent_1d": -2.9772104110315056
         },
         "fungible_info": {
           "name": "HOPR Token",
@@ -9905,11 +9905,11 @@
           "float": 19058.98584235598,
           "numeric": "19058.985842355982096935"
         },
-        "value": 1296378.7617799707,
-        "price": 68.0192940224,
+        "value": 1279822.2562551121,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -10406.294352935161,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -13042.94629430864,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -9996,11 +9996,11 @@
           "float": 10195.32375501082,
           "numeric": "10195.323755010820395444"
         },
-        "value": 864462.7733578266,
-        "price": 84.79012477980001,
+        "value": 834318.0425855684,
+        "price": 81.833403493,
         "changes": {
-          "absolute_1d": -6866.225462945295,
-          "percent_1d": -0.7880175539018985
+          "absolute_1d": -29923.060862235725,
+          "percent_1d": -3.462351043344347
         },
         "fungible_info": {
           "name": "Staked GNO",
@@ -10077,11 +10077,11 @@
           "float": 5659.63789382207,
           "numeric": "5659.637893822069234886"
         },
-        "value": 384964.5739602,
-        "price": 68.0192940224,
+        "value": 380048.05705668667,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -3090.1884466093034,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -3873.152207831794,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -10163,16 +10163,16 @@
         "name": "StakeWise Lending",
         "position_type": "loan",
         "quantity": {
-          "int": "4233607690904922152717",
+          "int": "4233650422439112300447",
           "decimals": 18,
-          "float": 4233.6076909049225,
-          "numeric": "4233.607690904922152717"
+          "float": 4233.650422439112,
+          "numeric": "4233.650422439112300447"
         },
-        "value": 358968.1243805493,
-        "price": 84.79012477980001,
+        "value": 346454.0232677698,
+        "price": 81.833403493,
         "changes": {
-          "absolute_1d": -2851.1997878562543,
-          "percent_1d": -0.7880175539018985
+          "absolute_1d": -12425.674976511917,
+          "percent_1d": -3.462351043344347
         },
         "fungible_info": {
           "name": "Staked GNO",
@@ -10246,11 +10246,11 @@
           "float": 2283362.1926558907,
           "numeric": "2283362.192655890599628216"
         },
-        "value": 262115.77012563517,
-        "price": 0.11479377690000002,
+        "value": 250578.70018407397,
+        "price": 0.1097411094,
         "changes": {
-          "absolute_1d": 4703.422201363399,
-          "percent_1d": 1.8271936988613735
+          "absolute_1d": -11612.293938980933,
+          "percent_1d": -4.428944624059394
         },
         "fungible_info": {
           "name": "CoW Protocol",
@@ -10334,16 +10334,16 @@
         "name": "StakeWise Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "3455009314661095861393",
+          "int": "3456265116233660516358",
           "decimals": 18,
-          "float": 3455.0093146610957,
-          "numeric": "3455.009314661095861393"
+          "float": 3456.2651162336606,
+          "numeric": "3456.265116233660516358"
         },
-        "value": 235007.29442406382,
-        "price": 68.0192940224,
+        "value": 232090.26208748156,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -1886.4510534759902,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -2365.282217154716,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -10427,11 +10427,11 @@
           "float": 207206.4446537731,
           "numeric": "207206.444653773100881358"
         },
-        "value": 221466.77768243608,
-        "price": 1.0688218605000002,
+        "value": 221681.64776104852,
+        "price": 1.0698588459999998,
         "changes": {
-          "absolute_1d": -510.71094482488115,
-          "percent_1d": -0.2300733051730508
+          "absolute_1d": -21.204803043947322,
+          "percent_1d": -0.009564515205240376
         },
         "fungible_info": {
           "name": "Monerium EURe (OLD)",
@@ -10502,11 +10502,11 @@
           "float": 207206.4446537731,
           "numeric": "207206.444653773100881358"
         },
-        "value": 221214.6149401657,
-        "price": 1.0676048967,
+        "value": 221468.10030189293,
+        "price": 1.0688282436,
         "changes": {
-          "absolute_1d": -674.9102000044368,
-          "percent_1d": -0.30416496658780545
+          "absolute_1d": 191.1647081944684,
+          "percent_1d": 0.08639161044126098
         },
         "fungible_info": {
           "name": "Monerium EURe",
@@ -10595,16 +10595,16 @@
         "name": "StakeWise Lending",
         "position_type": "loan",
         "quantity": {
-          "int": "2602637453712652065290",
+          "int": "2602671893500558847197",
           "decimals": 18,
-          "float": 2602.637453712652,
-          "numeric": "2602.637453712652065290"
+          "float": 2602.671893500559,
+          "numeric": "2602.671893500558847197"
         },
-        "value": 220677.95445687676,
-        "price": 84.79012477980001,
+        "value": 212985.4992207216,
+        "price": 81.833403493,
         "changes": {
-          "absolute_1d": -1752.793337898096,
-          "percent_1d": -0.7880175539018985
+          "absolute_1d": -7638.787285727041,
+          "percent_1d": -3.462351043344347
         },
         "fungible_info": {
           "name": "Staked GNO",
@@ -10681,11 +10681,11 @@
           "float": 3000,
           "numeric": "3000.000000000000000000"
         },
-        "value": 204057.8820672,
-        "price": 68.0192940224,
+        "value": 201451.7876514,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -1638.0138647999847,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -2053.0388766000106,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -10757,81 +10757,6 @@
     },
     {
       "type": "positions",
-      "id": "0x4d18815d14fe5c3304e87b3fa18318baa5c23820-xdai-asset-asset",
-      "attributes": {
-        "parent": null,
-        "protocol": null,
-        "name": "Asset",
-        "position_type": "wallet",
-        "quantity": {
-          "int": "2352761424084540117729400",
-          "decimals": 18,
-          "float": 2352761.42408454,
-          "numeric": "2352761.424084540117729400"
-        },
-        "value": 133320.1413199444,
-        "price": 0.056665389,
-        "changes": {
-          "absolute_1d": -1332.441730063205,
-          "percent_1d": -0.9895404156995302
-        },
-        "fungible_info": {
-          "name": "Safe Token",
-          "symbol": "SAFE",
-          "icon": {
-            "url": "https://cdn.zerion.io/0x5afe3855358e112b5647b952709e6165e1c1eeee.png"
-          },
-          "flags": {
-            "verified": true
-          },
-          "implementations": [
-            {
-              "chain_id": "arbitrum",
-              "address": "0x5afe3855358e112b5647b952709e6165e1c1eeee",
-              "decimals": 18
-            },
-            {
-              "chain_id": "ethereum",
-              "address": "0x5afe3855358e112b5647b952709e6165e1c1eeee",
-              "decimals": 18
-            },
-            {
-              "chain_id": "xdai",
-              "address": "0x4d18815d14fe5c3304e87b3fa18318baa5c23820",
-              "decimals": 18
-            }
-          ]
-        },
-        "flags": {
-          "displayable": true,
-          "is_trash": false
-        },
-        "updated_at": "2026-07-17T13:15:05Z",
-        "updated_at_block": 47249632
-      },
-      "relationships": {
-        "chain": {
-          "links": {
-            "related": "https://api.zerion.io/v1/chains/xdai"
-          },
-          "data": {
-            "type": "chains",
-            "id": "xdai"
-          }
-        },
-        "fungible": {
-          "links": {
-            "related": "https://api.zerion.io/v1/fungibles/0x5afe3855358e112b5647b952709e6165e1c1eeee?currency=usd"
-          },
-          "data": {
-            "type": "fungibles",
-            "id": "0x5afe3855358e112b5647b952709e6165e1c1eeee"
-          }
-        }
-      }
-    },
-    {
-      "type": "positions",
       "id": "0x93ed3fbe21207ec2e8f2d3c3de6e058cb73bc04d-ethereum-asset-asset",
       "attributes": {
         "parent": null,
@@ -10844,11 +10769,11 @@
           "float": 25415974.052224472,
           "numeric": "25415974.052224471819739949"
         },
-        "value": 130061.79433360478,
-        "price": 0.0051173248,
+        "value": 130329.30254369923,
+        "price": 0.005127849999999999,
         "changes": {
-          "absolute_1d": -2210.8898340497108,
-          "percent_1d": -1.6714636494768786
+          "absolute_1d": 194.98118653902202,
+          "percent_1d": 0.1498307168359414
         },
         "fungible_info": {
           "name": "Pinakion on xDai",
@@ -10907,6 +10832,81 @@
     },
     {
       "type": "positions",
+      "id": "0x4d18815d14fe5c3304e87b3fa18318baa5c23820-xdai-asset-asset",
+      "attributes": {
+        "parent": null,
+        "protocol": null,
+        "name": "Asset",
+        "position_type": "wallet",
+        "quantity": {
+          "int": "2352761424084540117729400",
+          "decimals": 18,
+          "float": 2352761.42408454,
+          "numeric": "2352761.424084540117729400"
+        },
+        "value": 129221.22859698563,
+        "price": 0.054923217999999996,
+        "changes": {
+          "absolute_1d": -4135.640034617187,
+          "percent_1d": -3.101182621527998
+        },
+        "fungible_info": {
+          "name": "Safe Token",
+          "symbol": "SAFE",
+          "icon": {
+            "url": "https://cdn.zerion.io/0x5afe3855358e112b5647b952709e6165e1c1eeee.png"
+          },
+          "flags": {
+            "verified": true
+          },
+          "implementations": [
+            {
+              "chain_id": "arbitrum",
+              "address": "0x5afe3855358e112b5647b952709e6165e1c1eeee",
+              "decimals": 18
+            },
+            {
+              "chain_id": "ethereum",
+              "address": "0x5afe3855358e112b5647b952709e6165e1c1eeee",
+              "decimals": 18
+            },
+            {
+              "chain_id": "xdai",
+              "address": "0x4d18815d14fe5c3304e87b3fa18318baa5c23820",
+              "decimals": 18
+            }
+          ]
+        },
+        "flags": {
+          "displayable": true,
+          "is_trash": false
+        },
+        "updated_at": "2026-07-17T13:15:05Z",
+        "updated_at_block": 47249632
+      },
+      "relationships": {
+        "chain": {
+          "links": {
+            "related": "https://api.zerion.io/v1/chains/xdai"
+          },
+          "data": {
+            "type": "chains",
+            "id": "xdai"
+          }
+        },
+        "fungible": {
+          "links": {
+            "related": "https://api.zerion.io/v1/fungibles/0x5afe3855358e112b5647b952709e6165e1c1eeee?currency=usd"
+          },
+          "data": {
+            "type": "fungibles",
+            "id": "0x5afe3855358e112b5647b952709e6165e1c1eeee"
+          }
+        }
+      }
+    },
+    {
+      "type": "positions",
       "id": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0-xdai-asset-asset",
       "attributes": {
         "parent": null,
@@ -10919,11 +10919,11 @@
           "float": 42073.211587,
           "numeric": "42073.211587"
         },
-        "value": 42040.43202809616,
-        "price": 0.9992208924000001,
+        "value": 42068.30652370034,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -26.76376281827106,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -42.822089509318175,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -10987,11 +10987,11 @@
           "float": 594.0915555301902,
           "numeric": "594.091555530190247674"
         },
-        "value": 40409.68819183299,
-        "price": 68.0192940224,
+        "value": 39893.60196338593,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -324.3767349730115,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -406.56435325442,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -11073,16 +11073,16 @@
         "name": "StakeWise Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "590511582432809189368",
+          "int": "590730487234709959172",
           "decimals": 18,
-          "float": 590.5115824328092,
-          "numeric": "590.511582432809189368"
+          "float": 590.7304872347099,
+          "numeric": "590.730487234709959172"
         },
-        "value": 40166.18094912994,
-        "price": 68.0192940224,
+        "value": 39667.90422453828,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -322.42205311663565,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -404.2642186285739,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -11169,11 +11169,11 @@
           "float": 575.7552646373505,
           "numeric": "575.755264637350427806"
         },
-        "value": 39162.466630312665,
-        "price": 68.0192940224,
+        "value": 38662.309103633044,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -314.36503540252306,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -394.01598056920193,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -11255,16 +11255,16 @@
         "name": "Spark Yield: wxDAI Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "32531191715053181239346",
+          "int": "32536283280111887602504",
           "decimals": 18,
-          "float": 32531.19171505318,
-          "numeric": "32531.191715053181239346"
+          "float": 32536.28328011189,
+          "numeric": "32536.283280111887602504"
         },
-        "value": 32431.679969061654,
-        "price": 0.9969410359490309,
+        "value": 32432.86223555905,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -6.055481852174125,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -3.394565575836168,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -11363,11 +11363,11 @@
           "float": 17.931841,
           "numeric": "17.931841000000000000"
         },
-        "value": 27980.086660461257,
-        "price": 1560.3577268201998,
+        "value": 28282.35132137263,
+        "price": 1577.2140362706,
         "changes": {
-          "absolute_1d": -203.47486253483657,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 320.5689471419428,
+          "percent_1d": 1.146453909309364
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -11648,11 +11648,11 @@
           "float": 3612731.103711516,
           "numeric": "3612731.103711515985049899"
         },
-        "value": 26716.718768553492,
-        "price": 0.007395158400000001,
+        "value": 25935.760466233933,
+        "price": 0.007178989999999999,
         "changes": {
-          "absolute_1d": 1041.7758116209043,
-          "percent_1d": 4.0575584271731024
+          "absolute_1d": -795.8564828450435,
+          "percent_1d": -2.9772104110315056
         },
         "fungible_info": {
           "name": "HOPR Token",
@@ -11718,11 +11718,11 @@
           "float": 4.980819456023965,
           "numeric": "4.980819456023964567"
         },
-        "value": 7775.20859543709,
-        "price": 1561.03,
+        "value": 7858.736937714611,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -56.13383526938833,
-          "percent_1d": -0.7167843286904341
+          "absolute_1d": 83.5283422775201,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -11948,11 +11948,11 @@
           "float": 7643.017135,
           "numeric": "7643.017135"
         },
-        "value": 7641.037593562035,
-        "price": 0.999741,
+        "value": 7640.793017013715,
+        "price": 0.999709,
         "changes": {
-          "absolute_1d": -0.2140044797806695,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -0.26750559972515475,
+          "percent_1d": -0.003500896229435835
         },
         "fungible_info": {
           "name": "USDC",
@@ -12254,11 +12254,11 @@
           "float": 16695205.768068071,
           "numeric": "16695205.768068071059878215"
         },
-        "value": 3333.208560629538,
-        "price": 0.00019965064264165994,
+        "value": 3346.752673104998,
+        "price": 0.00020046190023642195,
         "changes": {
-          "absolute_1d": 163.0537955654263,
-          "percent_1d": 5.143401746890075
+          "absolute_1d": 13.517441125977712,
+          "percent_1d": 0.4055351688441178
         },
         "fungible_info": {
           "name": "Giveth",
@@ -12344,11 +12344,11 @@
           "float": 2675.945929,
           "numeric": "2675.945929"
         },
-        "value": 2674.431343604186,
-        "price": 0.999434,
+        "value": 2674.120933876422,
+        "price": 0.999318,
         "changes": {
-          "absolute_1d": -0.22210351210651424,
-          "percent_1d": -0.00830401083722343
+          "absolute_1d": -0.24083513360983488,
+          "percent_1d": -0.009005331156031193
         },
         "fungible_info": {
           "name": "Tether USD",
@@ -12575,11 +12575,11 @@
           "float": 38.732422594655155,
           "numeric": "38.732422594655152873"
         },
-        "value": 538.6044421006213,
-        "price": 13.905777279600002,
+        "value": 544.9529613345082,
+        "price": 14.069684383999999,
         "changes": {
-          "absolute_1d": -4.749727019380316,
-          "percent_1d": -0.8741493650582965
+          "absolute_1d": 5.493469748044959,
+          "percent_1d": 1.018328499863741
         },
         "fungible_info": {
           "name": "UniCrypt",
@@ -12650,11 +12650,11 @@
           "float": 386.5931014259468,
           "numeric": "386.593101425946801869"
         },
-        "value": 386.3192684472689,
-        "price": 0.9992916765,
+        "value": 386.26744622191234,
+        "price": 0.9991576279999999,
         "changes": {
-          "absolute_1d": -0.06659626732056267,
-          "percent_1d": -0.01723568934638431
+          "absolute_1d": -0.4387003232168354,
+          "percent_1d": -0.1134453970117244
         },
         "fungible_info": {
           "name": "Gho Token",
@@ -12755,11 +12755,11 @@
           "float": 259.294,
           "numeric": "259.294000000000000000"
         },
-        "value": 263.66936087165516,
-        "price": 1.0168741308,
+        "value": 265.5804917585119,
+        "price": 1.0242446479999998,
         "changes": {
-          "absolute_1d": -2.351107428406749,
-          "percent_1d": -0.8838069654680814
+          "absolute_1d": 1.6449133999745413,
+          "percent_1d": 0.6232253378663621
         },
         "fungible_info": {
           "name": "LUSD Stablecoin",
@@ -12848,11 +12848,11 @@
           "float": 3.236637524539655,
           "numeric": "3.236637524539654861"
         },
-        "value": 220.15379942559568,
-        "price": 68.0192940224,
+        "value": 217.34213843270516,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -1.7672190468425981,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -2.2149808891141163,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -12934,11 +12934,11 @@
           "float": 17.62406453777785,
           "numeric": "17.624064537777851159"
         },
-        "value": 77.36568939368905,
-        "price": 4.389775651800001,
+        "value": 79.92276093796144,
+        "price": 4.534865426,
         "changes": {
-          "absolute_1d": -2.251315367284093,
-          "percent_1d": -2.8276815663224375
+          "absolute_1d": 2.492475264245712,
+          "percent_1d": 3.218992726888259
         },
         "fungible_info": {
           "name": "Uniswap",
@@ -13064,11 +13064,11 @@
           "float": 128297.80550886097,
           "numeric": "128297.805508860971417153"
         },
-        "value": 21.82750313233667,
-        "price": 0.00017013153924,
+        "value": 22.35322322524996,
+        "price": 0.00017422919384,
         "changes": {
-          "absolute_1d": 0.036818434654964705,
-          "percent_1d": 0.1689641017057264
+          "absolute_1d": 0.5355131670460231,
+          "percent_1d": 2.4544884207252426
         },
         "fungible_info": {
           "name": "Hop",
@@ -13159,11 +13159,11 @@
           "float": 0.0094638935050525,
           "numeric": "0.009463893505052495"
         },
-        "value": 14.767059356412165,
-        "price": 1560.3577268201998,
+        "value": 14.926585673938963,
+        "price": 1577.2140362706,
         "changes": {
-          "absolute_1d": -0.10738799379187469,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 0.1691867765712498,
+          "percent_1d": 1.146453909309364
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -13444,11 +13444,11 @@
           "float": 228.22754713671623,
           "numeric": "228.227547136716219694"
         },
-        "value": 14.09048039471505,
-        "price": 0.061738736499999995,
+        "value": 14.167408825800878,
+        "price": 0.062075805500000004,
         "changes": {
-          "absolute_1d": -0.24885281291278183,
-          "percent_1d": -1.7354559609536357
+          "absolute_1d": 0.09776702115019908,
+          "percent_1d": 0.6948792478702837
         },
         "fungible_info": {
           "name": "DAOhaus Token",
@@ -13514,11 +13514,11 @@
           "float": 13.721686616792075,
           "numeric": "13.721686616792074682"
         },
-        "value": 13.717345239806757,
-        "price": 0.9996836119999999,
+        "value": 13.718571382279462,
+        "price": 0.99977297,
         "changes": {
-          "absolute_1d": 0.008407908587692248,
-          "percent_1d": 0.061331585261137356
+          "absolute_1d": -0.014838830871854114,
+          "percent_1d": -0.10804913449424802
         },
         "fungible_info": {
           "name": "xDAI",
@@ -13579,11 +13579,11 @@
           "float": 7.496276585200129,
           "numeric": "7.496276585200128824"
         },
-        "value": 7.4733457446098805,
-        "price": 0.9969410359490309,
+        "value": 7.472448640624411,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -0.0013953859181725647,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -0.0007820992405305205,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -13642,16 +13642,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "5711783",
+          "int": "5712326",
           "decimals": 6,
-          "float": 5.711783,
-          "numeric": "5.711783"
+          "float": 5.712326,
+          "numeric": "5.712326"
         },
-        "value": 5.707332906455149,
-        "price": 0.9992208924000001,
+        "value": 5.711660034185615,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -0.003633399964376949,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -0.005814001975403826,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -13723,16 +13723,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "4672882904702380141",
+          "int": "4673036842135639426",
           "decimals": 18,
-          "float": 4.67288290470238,
-          "numeric": "4.672882904702380141"
+          "float": 4.673036842135639,
+          "numeric": "4.673036842135639426"
         },
-        "value": 4.658588723882508,
-        "price": 0.9969410359490309,
+        "value": 4.658182952793491,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -0.0008698284979722359,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -0.00048754585342081214,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -13806,11 +13806,11 @@
           "float": 4.5345021091516955,
           "numeric": "4.534502109151695072"
         },
-        "value": 4.5335869110444555,
-        "price": 0.9997981701000002,
+        "value": 4.532595376408008,
+        "price": 0.9995795055999999,
         "changes": {
-          "absolute_1d": 0.0020146343955254054,
-          "percent_1d": 0.04445773503176653
+          "absolute_1d": -0.0015739991410219645,
+          "percent_1d": -0.034714167263127926
         },
         "fungible_info": {
           "name": "Aave Ethereum DAI",
@@ -13902,11 +13902,11 @@
           "float": 0.700445,
           "numeric": "0.700445"
         },
-        "value": 0.7000485481300001,
-        "price": 0.999434,
+        "value": 0.69996729651,
+        "price": 0.999318,
         "changes": {
-          "absolute_1d": -5.813693499989725e-05,
-          "percent_1d": -0.00830401083722343
+          "absolute_1d": -6.304004999990731e-05,
+          "percent_1d": -0.009005331156031193
         },
         "fungible_info": {
           "name": "Tether USD",
@@ -14172,11 +14172,11 @@
           "float": 0.551442,
           "numeric": "0.551442"
         },
-        "value": 0.5510123673468409,
-        "price": 0.9992208924000001,
+        "value": 0.5513777106858719,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -0.00035078527023102435,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -0.0005612573367347329,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -14271,16 +14271,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "335696313414329",
+          "int": "335703014471482",
           "decimals": 18,
-          "float": 0.0003356963134143,
-          "numeric": "0.000335696313414329"
+          "float": 0.0003357030144715,
+          "numeric": "0.000335703014471482"
         },
-        "value": 0.5238063365011038,
-        "price": 1560.3577268201998,
+        "value": 0.5294755064427737,
+        "price": 1577.2140362706,
         "changes": {
-          "absolute_1d": -0.0038091884277487997,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 0.006001389478163421,
+          "percent_1d": 1.146453909309364
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -14574,11 +14574,11 @@
           "float": 0.0003314495319486,
           "numeric": "0.000331449531948640"
         },
-        "value": 0.5175237350808942,
-        "price": 1561.3952810199999,
+        "value": 0.5230654863111894,
+        "price": 1578.1150247399999,
         "changes": {
-          "absolute_1d": -0.003276468481269057,
-          "percent_1d": -0.6291219663238867
+          "absolute_1d": 0.006098807633234449,
+          "percent_1d": 1.1797293490619198
         },
         "fungible_info": {
           "name": "Aave Ethereum WETH",
@@ -14672,16 +14672,16 @@
         "name": "Spark Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "322857260107241",
+          "int": "322857260107264",
           "decimals": 18,
-          "float": 0.0003228572601072,
-          "numeric": "0.000322857260107241"
+          "float": 0.0003228572601073,
+          "numeric": "0.000322857260107264"
         },
-        "value": 0.5037728204683325,
-        "price": 1560.3577268201998,
+        "value": 0.5092150023530447,
+        "price": 1577.2140362706,
         "changes": {
-          "absolute_1d": -0.0036635020697928233,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 0.005771744906154286,
+          "percent_1d": 1.146453909309364
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -14978,11 +14978,11 @@
           "float": 0.4417392198179596,
           "numeric": "0.441739219817959570"
         },
-        "value": 0.4721405347816501,
-        "price": 1.0688218605000002,
+        "value": 0.47259861194738245,
+        "price": 1.0698588459999998,
         "changes": {
-          "absolute_1d": -0.001088774312480445,
-          "percent_1d": -0.2300733051730508
+          "absolute_1d": -4.520608984281971e-05,
+          "percent_1d": -0.009564515205240376
         },
         "fungible_info": {
           "name": "Monerium EURe (OLD)",
@@ -15087,16 +15087,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "2715158059688440",
+          "int": "2715159484821293",
           "decimals": 18,
-          "float": 0.0027151580596884,
-          "numeric": "0.002715158059688440"
+          "float": 0.0027151594848213,
+          "numeric": "0.002715159484821293"
         },
-        "value": 0.1846831343792371,
-        "price": 68.0192940224,
+        "value": 0.18232457732530122,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -0.0014824888489643473,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -0.0018581093261691162,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -15182,11 +15182,11 @@
           "float": 2.93021780334e-05,
           "numeric": "0.000029302178033350"
         },
-        "value": 0.0019931134631471443,
-        "price": 68.0192940224,
+        "value": 0.001967658715632647,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -1.59991246291547e-05,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -2.005283689050742e-05,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -15270,11 +15270,11 @@
           "float": 5.8e-05,
           "numeric": "0.000058"
         },
-        "value": 6.210194125877822e-05,
-        "price": 1.0707231251513485,
+        "value": 6.209415639762648e-05,
+        "price": 1.070588903407353,
         "changes": {
-          "absolute_1d": 9.339618965944932e-08,
-          "percent_1d": 0.15061825681499386
+          "absolute_1d": -3.2584903681101194e-08,
+          "percent_1d": -0.052449079089911255
         },
         "fungible_info": {
           "name": "Euro Coin",
@@ -15383,11 +15383,11 @@
           "float": 6.4093487e-09,
           "numeric": "0.000000006409348704"
         },
-        "value": 1.252915375984278e-05,
-        "price": 1954.82479398,
+        "value": 1.2664037084288657e-05,
+        "price": 1975.86957258,
         "changes": {
-          "absolute_1d": -9.158405158545558e-08,
-          "percent_1d": -0.7256632136238839
+          "absolute_1d": 1.34883324445875e-07,
+          "percent_1d": 1.0765557437581341
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -15534,11 +15534,11 @@
           "float": 1.3684081e-09,
           "numeric": "0.000000001368408093"
         },
-        "value": 2.6749980684792898e-06,
-        "price": 1954.82479398,
+        "value": 2.703795913830923e-06,
+        "price": 1975.86957258,
         "changes": {
-          "absolute_1d": -1.9553368550700192e-08,
-          "percent_1d": -0.7256632136238839
+          "absolute_1d": 2.879784535163277e-08,
+          "percent_1d": 1.0765557437581341
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -15685,11 +15685,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 6.80192940224e-17,
-        "price": 68.0192940224,
+        "value": 6.71505958838e-17,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -5.460046215999982e-19,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -6.843462922000028e-19,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -15799,11 +15799,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 6.80192940224e-17,
-        "price": 68.0192940224,
+        "value": 6.71505958838e-17,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -5.460046215999982e-19,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -6.843462922000028e-19,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -15890,11 +15890,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 6.80192940224e-17,
-        "price": 68.0192940224,
+        "value": 6.71505958838e-17,
+        "price": 67.1505958838,
         "changes": {
-          "absolute_1d": -5.460046215999982e-19,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -6.843462922000028e-19,
+          "percent_1d": -1.0088403855706751
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -16001,11 +16001,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 5.0889578e-21,
-        "price": 0.0050889578,
+        "value": 5.0647380000000006e-21,
+        "price": 0.005064738,
         "changes": {
-          "absolute_1d": -8.39091999999995e-23,
-          "percent_1d": -1.6221024047206156
+          "absolute_1d": -2.421979999999962e-23,
+          "percent_1d": -0.475928489719446
         },
         "fungible_info": {
           "name": "Elk",
@@ -20586,11 +20586,11 @@
           "float": 102600.36280436633,
           "numeric": "102600.362804366340203638"
         },
-        "value": 102514.02295746068,
-        "price": 0.9991584840000001,
+        "value": 102577.06944399887,
+        "price": 0.99977297,
         "changes": {
-          "absolute_1d": 8.989638588216621,
-          "percent_1d": 0.00876994845731005
+          "absolute_1d": -110.953520041905,
+          "percent_1d": -0.10804913449424802
         },
         "fungible_info": {
           "name": "xDAI",
@@ -20653,11 +20653,11 @@
           "float": 598.0633972072355,
           "numeric": "598.063397207235517897"
         },
-        "value": 40681.15376630879,
-        "price": 68.02147390440001,
+        "value": 40167.7613486223,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -325.24167125050735,
-          "percent_1d": -0.7931486485949546
+          "absolute_1d": -441.37638860071456,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -20728,16 +20728,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "33478972",
+          "int": "33482447",
           "decimals": 6,
-          "float": 33.478972,
-          "numeric": "33.478972"
+          "float": 33.482447,
+          "numeric": "33.482447"
         },
-        "value": 33.45288827847462,
-        "price": 0.9992208924000001,
+        "value": 33.470407056928,
+        "price": 0.9996404103,
         "changes": {
-          "absolute_1d": -0.02129676419293247,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -0.042214839938075954,
+          "percent_1d": -0.12596698661176964
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -20809,16 +20809,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "7416961709588890151",
+          "int": "7417274502230327111",
           "decimals": 18,
-          "float": 7.4169617095888905,
-          "numeric": "7.416961709588890151"
+          "float": 7.4172745022303275,
+          "numeric": "7.417274502230327111"
         },
-        "value": 7.394273490351844,
-        "price": 0.9969410359490309,
+        "value": 7.393697676624537,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -0.0013806219404468578,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -0.0007738568193254025,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -20892,11 +20892,11 @@
           "float": 7.316124490021198,
           "numeric": "7.316124490021198040"
         },
-        "value": 7.3146478773469905,
-        "price": 0.9997981701000002,
+        "value": 7.313193738343989,
+        "price": 0.9995994119999999,
         "changes": {
-          "absolute_1d": 0.0032504816812846116,
-          "percent_1d": 0.04445773503176653
+          "absolute_1d": -0.009524155735933348,
+          "percent_1d": -0.13006312510868145
         },
         "fungible_info": {
           "name": "Aave Ethereum DAI",
@@ -20988,11 +20988,11 @@
           "float": 0.0033103810274934,
           "numeric": "0.003310381027493371"
         },
-        "value": 5.165378614968274,
-        "price": 1560.3577268201998,
+        "value": 5.221601451206211,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -0.03756331123542456,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 0.05622283623793667,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -21286,11 +21286,11 @@
           "float": 0.0032878441854699,
           "numeric": "0.003287844185469904"
         },
-        "value": 5.125404863135371,
-        "price": 1558.8953046456002,
+        "value": 5.188525729915679,
+        "price": 1578.0935583399998,
         "changes": {
-          "absolute_1d": -0.04072076391403723,
-          "percent_1d": -0.7882263586628024
+          "absolute_1d": 0.05851562158712387,
+          "percent_1d": 1.140653143979664
         },
         "fungible_info": {
           "name": "Aave Ethereum WETH",
@@ -21384,16 +21384,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "19545555104707994",
+          "int": "19545568195803189",
           "decimals": 18,
-          "float": 0.019545555104708,
-          "numeric": "0.019545555104707994"
+          "float": 0.0195455681958032,
+          "numeric": "0.019545568195803189"
         },
-        "value": 1.3311401004354129,
-        "price": 68.10449195759999,
+        "value": 1.3128127312571052,
+        "price": 67.166772442,
         "changes": {
-          "absolute_1d": -0.009006722481649243,
-          "percent_1d": -0.6720698305312967
+          "absolute_1d": -0.014352038769142483,
+          "percent_1d": -1.0814059484760552
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -21480,11 +21480,11 @@
           "float": 0.8778517130262716,
           "numeric": "0.877851713026271642"
         },
-        "value": 0.8766336152067195,
-        "price": 0.9986124105,
+        "value": 0.8771122353230661,
+        "price": 0.9991576279999999,
         "changes": {
-          "absolute_1d": -0.0007475175081188556,
-          "percent_1d": -0.08519872154144625
+          "absolute_1d": -0.0009961735706628394,
+          "percent_1d": -0.1134453970117244
         },
         "fungible_info": {
           "name": "Gho Token",
@@ -21601,11 +21601,11 @@
           "float": 0.423089,
           "numeric": "0.423089"
         },
-        "value": 0.42284953162600003,
-        "price": 0.999434,
+        "value": 0.422801722569,
+        "price": 0.999321,
         "changes": {
-          "absolute_1d": -3.51163869999338e-05,
-          "percent_1d": -0.00830401083722343
+          "absolute_1d": -3.680874299999415e-05,
+          "percent_1d": -0.008705153450838665
         },
         "fungible_info": {
           "name": "Tether USD",
@@ -21871,11 +21871,11 @@
           "float": 0.187888,
           "numeric": "0.187888"
         },
-        "value": 0.18774161503125122,
-        "price": 0.9992208924000001,
+        "value": 0.18782043741044638,
+        "price": 0.9996404103,
         "changes": {
-          "absolute_1d": -0.0001195199909567457,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -0.00023689014862879332,
+          "percent_1d": -0.12596698661176964
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -21970,16 +21970,16 @@
         "name": "Spark Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "85282367392391",
+          "int": "85282367392397",
           "decimals": 18,
           "float": 8.52823673924e-05,
-          "numeric": "0.000085282367392391"
+          "numeric": "0.000085282367392397"
         },
-        "value": 0.13307100092223637,
-        "price": 1560.3577268201998,
+        "value": 0.134519419257194,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -0.0009677097840546378,
-          "percent_1d": -0.7219629157543261
+          "absolute_1d": 0.0014484183349482704,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -22276,11 +22276,11 @@
           "float": 7.93419268e-08,
           "numeric": "0.000000079341926811"
         },
-        "value": 0.00015509956573228932,
-        "price": 1954.82479398,
+        "value": 0.00015676177998919617,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -1.1337275366860651e-06,
-          "percent_1d": -0.7256632136238839
+          "absolute_1d": 1.662214256906852e-06,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -22427,11 +22427,11 @@
           "float": 5.92182977395e-05,
           "numeric": "0.000059218297739504"
         },
-        "value": 5.903715109555927e-05,
-        "price": 0.9969410359490309,
+        "value": 5.903006424780079e-05,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -1.1023122989753126e-08,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -6.178345364023154e-09,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -22508,11 +22508,11 @@
           "float": 8.29724369e-08,
           "numeric": "0.000000082972436925"
         },
-        "value": 8.868275440439741e-08,
-        "price": 1.0688218605000002,
+        "value": 8.874859604499686e-08,
+        "price": 1.0696153968000002,
         "changes": {
-          "absolute_1d": -2.0450585756246532e-10,
-          "percent_1d": -0.2300733051730508
+          "absolute_1d": -2.869069048002346e-11,
+          "percent_1d": -0.03231760232266234
         },
         "fungible_info": {
           "name": "Monerium EURe (OLD)",
@@ -22619,11 +22619,11 @@
           "float": 2.0972e-12,
           "numeric": "0.000000000002097152"
         },
-        "value": 1.4282547151786474e-10,
-        "price": 68.10449195759999,
+        "value": 1.408589311602852e-10,
+        "price": 67.166772442,
         "changes": {
-          "absolute_1d": -9.663816639971572e-13,
-          "percent_1d": -0.6720698305312967
+          "absolute_1d": -1.5399095338270775e-12,
+          "percent_1d": -1.0814059484760552
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -22936,11 +22936,11 @@
           "float": 122418.7908057843,
           "numeric": "122418.790805784296597702"
         },
-        "value": 8327106.584203861,
-        "price": 68.02147390440001,
+        "value": 8222019.265241485,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -66574.36703210045,
-          "percent_1d": -0.7931486485949546
+          "absolute_1d": -90346.2141890619,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -23011,11 +23011,11 @@
           "float": 1720613.0020162992,
           "numeric": "1720613.002016299144505464"
         },
-        "value": 1839028.7900155515,
-        "price": 1.0688218605000002,
+        "value": 1840813.0407497531,
+        "price": 1.0698588459999998,
         "changes": {
-          "absolute_1d": -4240.871433347696,
-          "percent_1d": -0.2300733051730508
+          "absolute_1d": -176.08168454212137,
+          "percent_1d": -0.009564515205240376
         },
         "fungible_info": {
           "name": "Monerium EURe (OLD)",
@@ -23086,11 +23086,11 @@
           "float": 1720613.0020162992,
           "numeric": "1720613.002016299144505464"
         },
-        "value": 1836934.866278288,
-        "price": 1.0676048967,
+        "value": 1839075.5795052215,
+        "price": 1.068849054,
         "changes": {
-          "absolute_1d": -5604.35881838249,
-          "percent_1d": -0.30416496658780545
+          "absolute_1d": -167.6893946249038,
+          "percent_1d": -0.0091173037009451
         },
         "fungible_info": {
           "name": "Monerium EURe",
@@ -23184,11 +23184,11 @@
           "float": 1144949.492156935,
           "numeric": "1144949.492156934974802497"
         },
-        "value": 1141447.1328202516,
-        "price": 0.9969410359490309,
+        "value": 1141310.1129623393,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -213.12532698293217,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -119.45452093239874,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -23285,16 +23285,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "1062260298477",
+          "int": "1062425165184",
           "decimals": 6,
-          "float": 1062260.298477,
-          "numeric": "1062260.298477"
+          "float": 1062425.165184,
+          "numeric": "1062425.165184"
         },
-        "value": 1061432.6834052785,
-        "price": 0.9992208924000001,
+        "value": 1062301.3034085422,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -675.7288452039938,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -1081.335695669055,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -23368,11 +23368,11 @@
           "float": 426.3476767499987,
           "numeric": "426.347676749998702527"
         },
-        "value": 832973.1764402308,
-        "price": 1953.7415632000002,
+        "value": 842366.9979782013,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -6399.792931524687,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 8931.988611533307,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -23501,16 +23501,16 @@
         "name": "wstETH/sDAI Pool 0.3% #10316",
         "position_type": "deposit",
         "quantity": {
-          "int": "293314795808662307188",
+          "int": "283974526301738878937",
           "decimals": 18,
-          "float": 293.3147958086623,
-          "numeric": "293.314795808662307188"
+          "float": 283.9745263017389,
+          "numeric": "283.974526301738878937"
         },
-        "value": 573061.3076729048,
-        "price": 1953.7415632000002,
+        "value": 561069.7143855804,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -4402.871316755423,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 5949.269512215629,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -23603,8 +23603,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -23661,11 +23661,11 @@
           "float": 2636695.6156611755,
           "numeric": "2636695.615661175416733490"
         },
-        "value": 460278.204180263,
-        "price": 0.1745663024,
+        "value": 460653.6282398119,
+        "price": 0.1747086867,
         "changes": {
-          "absolute_1d": -638.1109246591222,
-          "percent_1d": -0.13844398728082297
+          "absolute_1d": 365.71442794427276,
+          "percent_1d": 0.07945340665489464
         },
         "fungible_info": {
           "name": "BRLA Token",
@@ -23736,11 +23736,11 @@
           "float": 5.56068612,
           "numeric": "5.56068612"
         },
-        "value": 272303.16055478336,
-        "price": 48969.34563082,
+        "value": 273726.2022000465,
+        "price": 49225.2567926,
         "changes": {
-          "absolute_1d": -3676.4375871958327,
-          "percent_1d": -1.3321410756256258
+          "absolute_1d": 1158.4891598697286,
+          "percent_1d": 0.42502802219239744
         },
         "fungible_info": {
           "name": "Wrapped BTC",
@@ -23975,11 +23975,11 @@
           "float": 200000,
           "numeric": "199999.999999999999999996"
         },
-        "value": 254555.7056,
-        "price": 1.2727785280000001,
+        "value": 254500.68257999994,
+        "price": 1.2725034129,
         "changes": {
-          "absolute_1d": -5.953599999949802,
-          "percent_1d": -0.0023387653972140043
+          "absolute_1d": -306.24431999996887,
+          "percent_1d": -0.12018681113804552
         },
         "fungible_info": {
           "name": "Savings xDAI",
@@ -24002,8 +24002,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -24058,16 +24058,16 @@
         "name": "wstETH/GNO Pool 0.3% #5847",
         "position_type": "deposit",
         "quantity": {
-          "int": "2877633502888619301968",
+          "int": "2936882399199672865332",
           "decimals": 18,
-          "float": 2877.633502888619,
-          "numeric": "2877.633502888619301968"
+          "float": 2936.882399199673,
+          "numeric": "2936.882399199672865332"
         },
-        "value": 195740.8722231654,
-        "price": 68.02147390440001,
+        "value": 197249.97696046016,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -1564.928290372598,
-          "percent_1d": -0.7931486485949546
+          "absolute_1d": -2167.4467174498714,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -24100,8 +24100,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -24156,16 +24156,16 @@
         "name": "Curve GNO/osGNO Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "2160476735041340306837",
+          "int": "2161429583073554208195",
           "decimals": 18,
-          "float": 2160.4767350413404,
-          "numeric": "2160.476735041340306837"
+          "float": 2161.429583073554,
+          "numeric": "2161.429583073554208195"
         },
-        "value": 183216.45054753643,
-        "price": 84.8037137248,
+        "value": 176895.07771017237,
+        "price": 81.841702869,
         "changes": {
-          "absolute_1d": -1425.6535929949896,
-          "percent_1d": -0.7721172804172061
+          "absolute_1d": -6504.390875196783,
+          "percent_1d": -3.546570186581044
         },
         "fungible_info": {
           "name": "Staked GNO",
@@ -24262,11 +24262,11 @@
           "float": 103.30035045922249,
           "numeric": "103.300350459222489763"
         },
-        "value": 161100.8302145156,
-        "price": 1559.5380799614002,
+        "value": 162939.93210697448,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -1256.831919258344,
-          "percent_1d": -0.7741130925023931
+          "absolute_1d": 1754.4320846920891,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -24535,6 +24535,110 @@
     },
     {
       "type": "positions",
+      "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d-xdai-curve usdc.e/wxdai pool-deposit",
+      "attributes": {
+        "parent": null,
+        "protocol": "Curve",
+        "protocol_module": "liquidity_pool",
+        "pool_address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
+        "group_id": "28a5fc76e023148dcb2034684178353cc67c77850c8d124b9d4afab80a2c9a77",
+        "name": "Curve USDC.e/wxDAI Pool",
+        "position_type": "deposit",
+        "quantity": {
+          "int": "126370746382710030428514",
+          "decimals": 18,
+          "float": 126370.74638271003,
+          "numeric": "126370.746382710030428514"
+        },
+        "value": 125969.05961107406,
+        "price": 0.9968213626718682,
+        "changes": {
+          "absolute_1d": -13.18447413831018,
+          "percent_1d": -0.010465343139465233
+        },
+        "fungible_info": {
+          "name": "Wrapped xDAI",
+          "symbol": "wxDAI",
+          "icon": {
+            "url": "https://cdn.zerion.io/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d.png"
+          },
+          "flags": {
+            "verified": false
+          },
+          "implementations": [
+            {
+              "chain_id": "xdai",
+              "address": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d",
+              "decimals": 18
+            }
+          ]
+        },
+        "flags": {
+          "displayable": true,
+          "is_trash": false
+        },
+        "updated_at": "2026-12-21T09:22:20Z",
+        "updated_at_block": 49900980,
+        "application_metadata": {
+          "name": "Curve",
+          "icon": {
+            "url": "https://cdn.zerion.io/protocol/icons/curve.jpg"
+          },
+          "url": "https://curve.finance"
+        },
+        "receipt": {
+          "fungible_info": {
+            "name": "USDC.e/sDAI",
+            "symbol": "USDCesDAI",
+            "icon": null,
+            "flags": {
+              "verified": false
+            },
+            "implementations": [
+              {
+                "chain_id": "xdai",
+                "address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
+                "decimals": 18
+              }
+            ]
+          },
+          "quantity": {
+            "int": "196988562530827705424361",
+            "decimals": 18,
+            "float": 196988.5625308277,
+            "numeric": "196988.562530827705424361"
+          }
+        }
+      },
+      "relationships": {
+        "chain": {
+          "links": {
+            "related": "https://api.zerion.io/v1/chains/xdai"
+          },
+          "data": {
+            "type": "chains",
+            "id": "xdai"
+          }
+        },
+        "dapp": {
+          "data": {
+            "type": "dapps",
+            "id": "curve"
+          }
+        },
+        "fungible": {
+          "links": {
+            "related": "https://api.zerion.io/v1/fungibles/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d?currency=usd"
+          },
+          "data": {
+            "type": "fungibles",
+            "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d"
+          }
+        }
+      }
+    },
+    {
+      "type": "positions",
       "id": "0x6c76971f98945ae98dd7d4dfca8711ebea946ea6-xdai-curve weth/wsteth pool-deposit",
       "attributes": {
         "parent": null,
@@ -24545,16 +24649,16 @@
         "name": "Curve WETH/wstETH Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "66125603191794158946",
+          "int": "59680456926522787718",
           "decimals": 18,
-          "float": 66.12560319179416,
-          "numeric": "66.125603191794158946"
+          "float": 59.68045692652279,
+          "numeric": "59.680456926522787718"
         },
-        "value": 129192.33934747883,
-        "price": 1953.7415632000002,
+        "value": 117915.14315824755,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -992.594051703476,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 1250.3062422253715,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -24724,11 +24828,11 @@
           "float": 101086.675918,
           "numeric": "101086.675918"
         },
-        "value": 101007.91852053355,
-        "price": 0.9992208924000001,
+        "value": 101074.89082897476,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -64.30362019696622,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -102.88595809732215,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -24813,214 +24917,6 @@
     },
     {
       "type": "positions",
-      "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d-xdai-curve usdc.e/wxdai pool-deposit",
-      "attributes": {
-        "parent": null,
-        "protocol": "Curve",
-        "protocol_module": "liquidity_pool",
-        "pool_address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
-        "group_id": "28a5fc76e023148dcb2034684178353cc67c77850c8d124b9d4afab80a2c9a77",
-        "name": "Curve USDC.e/wxDAI Pool",
-        "position_type": "deposit",
-        "quantity": {
-          "int": "100375123982142508584193",
-          "decimals": 18,
-          "float": 100375.12398214251,
-          "numeric": "100375.123982142508584193"
-        },
-        "value": 100068.08008626958,
-        "price": 0.9969410359490309,
-        "changes": {
-          "absolute_1d": -18.68421381569351,
-          "percent_1d": -0.018668016641720797
-        },
-        "fungible_info": {
-          "name": "Wrapped xDAI",
-          "symbol": "wxDAI",
-          "icon": {
-            "url": "https://cdn.zerion.io/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d.png"
-          },
-          "flags": {
-            "verified": false
-          },
-          "implementations": [
-            {
-              "chain_id": "xdai",
-              "address": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d",
-              "decimals": 18
-            }
-          ]
-        },
-        "flags": {
-          "displayable": true,
-          "is_trash": false
-        },
-        "updated_at": "2026-12-21T09:22:20Z",
-        "updated_at_block": 49900980,
-        "application_metadata": {
-          "name": "Curve",
-          "icon": {
-            "url": "https://cdn.zerion.io/protocol/icons/curve.jpg"
-          },
-          "url": "https://curve.finance"
-        },
-        "receipt": {
-          "fungible_info": {
-            "name": "USDC.e/sDAI",
-            "symbol": "USDCesDAI",
-            "icon": null,
-            "flags": {
-              "verified": false
-            },
-            "implementations": [
-              {
-                "chain_id": "xdai",
-                "address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
-                "decimals": 18
-              }
-            ]
-          },
-          "quantity": {
-            "int": "196988562530827705424361",
-            "decimals": 18,
-            "float": 196988.5625308277,
-            "numeric": "196988.562530827705424361"
-          }
-        }
-      },
-      "relationships": {
-        "chain": {
-          "links": {
-            "related": "https://api.zerion.io/v1/chains/xdai"
-          },
-          "data": {
-            "type": "chains",
-            "id": "xdai"
-          }
-        },
-        "dapp": {
-          "data": {
-            "type": "dapps",
-            "id": "curve"
-          }
-        },
-        "fungible": {
-          "links": {
-            "related": "https://api.zerion.io/v1/fungibles/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d?currency=usd"
-          },
-          "data": {
-            "type": "fungibles",
-            "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d"
-          }
-        }
-      }
-    },
-    {
-      "type": "positions",
-      "id": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0-xdai-curve usdc.e/wxdai pool-deposit",
-      "attributes": {
-        "parent": null,
-        "protocol": "Curve",
-        "protocol_module": "liquidity_pool",
-        "pool_address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
-        "group_id": "28a5fc76e023148dcb2034684178353cc67c77850c8d124b9d4afab80a2c9a77",
-        "name": "Curve USDC.e/wxDAI Pool",
-        "position_type": "deposit",
-        "quantity": {
-          "int": "100137801229",
-          "decimals": 6,
-          "float": 100137.801229,
-          "numeric": "100137.801229"
-        },
-        "value": 100059.78310701522,
-        "price": 0.9992208924000001,
-        "changes": {
-          "absolute_1d": -63.70001861384662,
-          "percent_1d": -0.06362145685036014
-        },
-        "fungible_info": {
-          "name": "USDC (Gnosis)",
-          "symbol": "USDC.e",
-          "icon": {
-            "url": "https://cdn.zerion.io/154d5ebc-2da0-402a-8f3c-728bdde352e3.png"
-          },
-          "flags": {
-            "verified": true
-          },
-          "implementations": [
-            {
-              "chain_id": "xdai",
-              "address": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0",
-              "decimals": 6
-            }
-          ]
-        },
-        "flags": {
-          "displayable": true,
-          "is_trash": false
-        },
-        "updated_at": "2026-12-21T09:22:20Z",
-        "updated_at_block": 49900980,
-        "application_metadata": {
-          "name": "Curve",
-          "icon": {
-            "url": "https://cdn.zerion.io/protocol/icons/curve.jpg"
-          },
-          "url": "https://curve.finance"
-        },
-        "receipt": {
-          "fungible_info": {
-            "name": "USDC.e/sDAI",
-            "symbol": "USDCesDAI",
-            "icon": null,
-            "flags": {
-              "verified": false
-            },
-            "implementations": [
-              {
-                "chain_id": "xdai",
-                "address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
-                "decimals": 18
-              }
-            ]
-          },
-          "quantity": {
-            "int": "196988562530827705424361",
-            "decimals": 18,
-            "float": 196988.5625308277,
-            "numeric": "196988.562530827705424361"
-          }
-        }
-      },
-      "relationships": {
-        "chain": {
-          "links": {
-            "related": "https://api.zerion.io/v1/chains/xdai"
-          },
-          "data": {
-            "type": "chains",
-            "id": "xdai"
-          }
-        },
-        "dapp": {
-          "data": {
-            "type": "dapps",
-            "id": "curve"
-          }
-        },
-        "fungible": {
-          "links": {
-            "related": "https://api.zerion.io/v1/fungibles/154d5ebc-2da0-402a-8f3c-728bdde352e3?currency=usd"
-          },
-          "data": {
-            "type": "fungibles",
-            "id": "154d5ebc-2da0-402a-8f3c-728bdde352e3"
-          }
-        }
-      }
-    },
-    {
-      "type": "positions",
       "id": "0x420ca0f9b9b604ce0fd9c18ef134c705e5fa3430-xdai-curve usdc.e/eure pool-deposit",
       "attributes": {
         "parent": null,
@@ -25036,11 +24932,11 @@
           "float": 91726.01982497425,
           "numeric": "91726.019824974250756097"
         },
-        "value": 97927.14791994377,
-        "price": 1.0676048967,
+        "value": 98041.26951710896,
+        "price": 1.068849054,
         "changes": {
-          "absolute_1d": -298.7688268534548,
-          "percent_1d": -0.30416496658780545
+          "absolute_1d": -8.939535338722635,
+          "percent_1d": -0.0091173037009451
         },
         "fungible_info": {
           "name": "Monerium EURe",
@@ -25165,16 +25061,16 @@
         "name": "Curve GNO/osGNO Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "1214678326053763594006",
+          "int": "1213529882059393873714",
           "decimals": 18,
-          "float": 1214.6783260537636,
-          "numeric": "1214.678326053763594006"
+          "float": 1213.529882059394,
+          "numeric": "1213.529882059393873714"
         },
-        "value": 82624.21005790637,
-        "price": 68.02147390440001,
+        "value": 81504.36712831115,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -660.5721243639273,
-          "percent_1d": -0.7931486485949546
+          "absolute_1d": -895.5964188806975,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -25269,23 +25165,26 @@
     },
     {
       "type": "positions",
-      "id": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0-xdai-asset-asset",
+      "id": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0-xdai-curve usdc.e/wxdai pool-deposit",
       "attributes": {
         "parent": null,
-        "protocol": null,
-        "name": "Asset",
-        "position_type": "wallet",
+        "protocol": "Curve",
+        "protocol_module": "liquidity_pool",
+        "pool_address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
+        "group_id": "28a5fc76e023148dcb2034684178353cc67c77850c8d124b9d4afab80a2c9a77",
+        "name": "Curve USDC.e/wxDAI Pool",
+        "position_type": "deposit",
         "quantity": {
-          "int": "65904541971",
+          "int": "74157313486",
           "decimals": 6,
-          "float": 65904.541971,
-          "numeric": "65904.541971"
+          "float": 74157.313486,
+          "numeric": "74157.313486"
         },
-        "value": 65853.19524147589,
-        "price": 0.9992208924000001,
+        "value": 74148.66792976455,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -41.92343449492182,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -75.47726917164982,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -25308,8 +25207,38 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-02T10:04:50Z",
-        "updated_at_block": 49579102
+        "updated_at": "2026-12-21T09:22:20Z",
+        "updated_at_block": 49900980,
+        "application_metadata": {
+          "name": "Curve",
+          "icon": {
+            "url": "https://cdn.zerion.io/protocol/icons/curve.jpg"
+          },
+          "url": "https://curve.finance"
+        },
+        "receipt": {
+          "fungible_info": {
+            "name": "USDC.e/sDAI",
+            "symbol": "USDCesDAI",
+            "icon": null,
+            "flags": {
+              "verified": false
+            },
+            "implementations": [
+              {
+                "chain_id": "xdai",
+                "address": "0x4a053d86bcccdfb6f85c46b38c5873129212dc1f",
+                "decimals": 18
+              }
+            ]
+          },
+          "quantity": {
+            "int": "196988562530827705424361",
+            "decimals": 18,
+            "float": 196988.5625308277,
+            "numeric": "196988.562530827705424361"
+          }
+        }
       },
       "relationships": {
         "chain": {
@@ -25319,6 +25248,12 @@
           "data": {
             "type": "chains",
             "id": "xdai"
+          }
+        },
+        "dapp": {
+          "data": {
+            "type": "dapps",
+            "id": "curve"
           }
         },
         "fungible": {
@@ -25344,16 +25279,16 @@
         "name": "Curve WETH/wstETH Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "35060588418573254930",
+          "int": "43130625888446330972",
           "decimals": 18,
-          "float": 35.06058841857325,
-          "numeric": "35.060588418573254930"
+          "float": 43.13062588844633,
+          "numeric": "43.130625888446330972"
         },
-        "value": 54678.322744618636,
-        "price": 1559.5380799614002,
+        "value": 68031.72712147696,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -426.57422202877206,
-          "percent_1d": -0.7741130925023931
+          "absolute_1d": 732.5217538483703,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -25658,6 +25593,247 @@
     },
     {
       "type": "positions",
+      "id": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0-xdai-asset-asset",
+      "attributes": {
+        "parent": null,
+        "protocol": null,
+        "name": "Asset",
+        "position_type": "wallet",
+        "quantity": {
+          "int": "65904541971",
+          "decimals": 6,
+          "float": 65904.541971,
+          "numeric": "65904.541971"
+        },
+        "value": 65896.85855587885,
+        "price": 0.999883416,
+        "changes": {
+          "absolute_1d": -67.07760327534925,
+          "percent_1d": -0.10168829694078285
+        },
+        "fungible_info": {
+          "name": "USDC (Gnosis)",
+          "symbol": "USDC.e",
+          "icon": {
+            "url": "https://cdn.zerion.io/154d5ebc-2da0-402a-8f3c-728bdde352e3.png"
+          },
+          "flags": {
+            "verified": true
+          },
+          "implementations": [
+            {
+              "chain_id": "xdai",
+              "address": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0",
+              "decimals": 6
+            }
+          ]
+        },
+        "flags": {
+          "displayable": true,
+          "is_trash": false
+        },
+        "updated_at": "2026-12-02T10:04:50Z",
+        "updated_at_block": 49579102
+      },
+      "relationships": {
+        "chain": {
+          "links": {
+            "related": "https://api.zerion.io/v1/chains/xdai"
+          },
+          "data": {
+            "type": "chains",
+            "id": "xdai"
+          }
+        },
+        "fungible": {
+          "links": {
+            "related": "https://api.zerion.io/v1/fungibles/154d5ebc-2da0-402a-8f3c-728bdde352e3?currency=usd"
+          },
+          "data": {
+            "type": "fungibles",
+            "id": "154d5ebc-2da0-402a-8f3c-728bdde352e3"
+          }
+        }
+      }
+    },
+    {
+      "type": "positions",
+      "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d-xdai-usdc.e/wxdai pool 0.01% #5513-deposit",
+      "attributes": {
+        "parent": null,
+        "protocol": "Uniswap V3",
+        "protocol_module": "liquidity_pool",
+        "pool_address": "0xf5e40cc12f69121b0329c256a99f4ab3ebdfaa2e",
+        "group_id": "bf8e556d29cb17474928a039c082695347734b0ca77edcbb2054b291176f157a",
+        "name": "USDC.e/wxDAI Pool 0.01% #5513",
+        "position_type": "deposit",
+        "quantity": {
+          "int": "61719602039530476860759",
+          "decimals": 18,
+          "float": 61719.60203953048,
+          "numeric": "61719.602039530476860759"
+        },
+        "value": 61523.41780861019,
+        "price": 0.9968213626718682,
+        "changes": {
+          "absolute_1d": -6.439310680754716,
+          "percent_1d": -0.010465343139465233
+        },
+        "fungible_info": {
+          "name": "Wrapped xDAI",
+          "symbol": "wxDAI",
+          "icon": {
+            "url": "https://cdn.zerion.io/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d.png"
+          },
+          "flags": {
+            "verified": false
+          },
+          "implementations": [
+            {
+              "chain_id": "xdai",
+              "address": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d",
+              "decimals": 18
+            }
+          ]
+        },
+        "flags": {
+          "displayable": true,
+          "is_trash": false
+        },
+        "updated_at": "2026-12-27T06:01:05Z",
+        "updated_at_block": 49999606,
+        "application_metadata": {
+          "name": "Uniswap V3",
+          "icon": {
+            "url": "https://cdn.zerion.io/protocol/icons/uniswap-v3.jpg"
+          },
+          "url": "https://app.uniswap.org/pools"
+        },
+        "receipt": {
+          "nft_info": {
+            "chain_id": "xdai",
+            "contract_address": "0xae8fbe656a77519a7490054274910129c9244fa3",
+            "token_id": "5513"
+          }
+        }
+      },
+      "relationships": {
+        "chain": {
+          "links": {
+            "related": "https://api.zerion.io/v1/chains/xdai"
+          },
+          "data": {
+            "type": "chains",
+            "id": "xdai"
+          }
+        },
+        "dapp": {
+          "data": {
+            "type": "dapps",
+            "id": "uniswap-v3"
+          }
+        },
+        "fungible": {
+          "links": {
+            "related": "https://api.zerion.io/v1/fungibles/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d?currency=usd"
+          },
+          "data": {
+            "type": "fungibles",
+            "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d"
+          }
+        }
+      }
+    },
+    {
+      "type": "positions",
+      "id": "0xaf204776c7245bf4147c2612bf6e5972ee483701-xdai-wsteth/sdai pool 0.3% #10316-deposit",
+      "attributes": {
+        "parent": null,
+        "protocol": "Uniswap V3",
+        "protocol_module": "liquidity_pool",
+        "pool_address": "0x672099254bbbc741893bee2d556ed75ba8b71a37",
+        "group_id": "10bf0c78ca396f5d97abec9d35f44459e473ac46dce67611a6d3976d7db25fba",
+        "name": "wstETH/sDAI Pool 0.3% #10316",
+        "position_type": "deposit",
+        "quantity": {
+          "int": "42733561550222247781397",
+          "decimals": 18,
+          "float": 42733.56155022225,
+          "numeric": "42733.561550222247781397"
+        },
+        "value": 54378.60291803002,
+        "price": 1.2725034129,
+        "changes": {
+          "absolute_1d": -65.4345524906239,
+          "percent_1d": -0.12018681113804552
+        },
+        "fungible_info": {
+          "name": "Savings xDAI",
+          "symbol": "sDAI",
+          "icon": {
+            "url": "https://cdn.zerion.io/0xaf204776c7245bf4147c2612bf6e5972ee483701.png"
+          },
+          "flags": {
+            "verified": false
+          },
+          "implementations": [
+            {
+              "chain_id": "xdai",
+              "address": "0xaf204776c7245bf4147c2612bf6e5972ee483701",
+              "decimals": 18
+            }
+          ]
+        },
+        "flags": {
+          "displayable": true,
+          "is_trash": false
+        },
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
+        "application_metadata": {
+          "name": "Uniswap V3",
+          "icon": {
+            "url": "https://cdn.zerion.io/protocol/icons/uniswap-v3.jpg"
+          },
+          "url": "https://app.uniswap.org/pools"
+        },
+        "receipt": {
+          "nft_info": {
+            "chain_id": "xdai",
+            "contract_address": "0xae8fbe656a77519a7490054274910129c9244fa3",
+            "token_id": "10316"
+          }
+        }
+      },
+      "relationships": {
+        "chain": {
+          "links": {
+            "related": "https://api.zerion.io/v1/chains/xdai"
+          },
+          "data": {
+            "type": "chains",
+            "id": "xdai"
+          }
+        },
+        "dapp": {
+          "data": {
+            "type": "dapps",
+            "id": "uniswap-v3"
+          }
+        },
+        "fungible": {
+          "links": {
+            "related": "https://api.zerion.io/v1/fungibles/0xaf204776c7245bf4147c2612bf6e5972ee483701?currency=usd"
+          },
+          "data": {
+            "type": "fungibles",
+            "id": "0xaf204776c7245bf4147c2612bf6e5972ee483701"
+          }
+        }
+      }
+    },
+    {
+      "type": "positions",
       "id": "0x6c76971f98945ae98dd7d4dfca8711ebea946ea6-xdai-wsteth/gno pool 0.3% #5847-deposit",
       "attributes": {
         "parent": null,
@@ -25668,16 +25844,16 @@
         "name": "wstETH/GNO Pool 0.3% #5847",
         "position_type": "deposit",
         "quantity": {
-          "int": "26744393668820774176",
+          "int": "24702098420249765778",
           "decimals": 18,
-          "float": 26.744393668820774,
-          "numeric": "26.744393668820774176"
+          "float": 24.702098420249765,
+          "numeric": "24.702098420249765778"
         },
-        "value": 52251.63349335809,
-        "price": 1953.7415632000002,
+        "value": 48805.783694300204,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -401.4530649360022,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 517.509239061772,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -25770,8 +25946,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -25816,94 +25992,6 @@
     },
     {
       "type": "positions",
-      "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d-xdai-usdc.e/wxdai pool 0.01% #5513-deposit",
-      "attributes": {
-        "parent": null,
-        "protocol": "Uniswap V3",
-        "protocol_module": "liquidity_pool",
-        "pool_address": "0xf5e40cc12f69121b0329c256a99f4ab3ebdfaa2e",
-        "group_id": "bf8e556d29cb17474928a039c082695347734b0ca77edcbb2054b291176f157a",
-        "name": "USDC.e/wxDAI Pool 0.01% #5513",
-        "position_type": "deposit",
-        "quantity": {
-          "int": "51231752679029504390185",
-          "decimals": 18,
-          "float": 51231.7526790295,
-          "numeric": "51231.752679029504390185"
-        },
-        "value": 51075.03658931621,
-        "price": 0.9969410359490309,
-        "changes": {
-          "absolute_1d": -9.53647660130082,
-          "percent_1d": -0.018668016641720797
-        },
-        "fungible_info": {
-          "name": "Wrapped xDAI",
-          "symbol": "wxDAI",
-          "icon": {
-            "url": "https://cdn.zerion.io/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d.png"
-          },
-          "flags": {
-            "verified": false
-          },
-          "implementations": [
-            {
-              "chain_id": "xdai",
-              "address": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d",
-              "decimals": 18
-            }
-          ]
-        },
-        "flags": {
-          "displayable": true,
-          "is_trash": false
-        },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
-        "application_metadata": {
-          "name": "Uniswap V3",
-          "icon": {
-            "url": "https://cdn.zerion.io/protocol/icons/uniswap-v3.jpg"
-          },
-          "url": "https://app.uniswap.org/pools"
-        },
-        "receipt": {
-          "nft_info": {
-            "chain_id": "xdai",
-            "contract_address": "0xae8fbe656a77519a7490054274910129c9244fa3",
-            "token_id": "5513"
-          }
-        }
-      },
-      "relationships": {
-        "chain": {
-          "links": {
-            "related": "https://api.zerion.io/v1/chains/xdai"
-          },
-          "data": {
-            "type": "chains",
-            "id": "xdai"
-          }
-        },
-        "dapp": {
-          "data": {
-            "type": "dapps",
-            "id": "uniswap-v3"
-          }
-        },
-        "fungible": {
-          "links": {
-            "related": "https://api.zerion.io/v1/fungibles/0xe91d153e0b41518a2ce8dd3d7944fa863463a97d?currency=usd"
-          },
-          "data": {
-            "type": "fungibles",
-            "id": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d"
-          }
-        }
-      }
-    },
-    {
-      "type": "positions",
       "id": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0-xdai-usdc.e/wxdai pool 0.01% #5513-deposit",
       "attributes": {
         "parent": null,
@@ -25914,16 +26002,16 @@
         "name": "USDC.e/wxDAI Pool 0.01% #5513",
         "position_type": "deposit",
         "quantity": {
-          "int": "49744517834",
+          "int": "39257262504",
           "decimals": 6,
-          "float": 49744.517834,
-          "numeric": "49744.517834"
+          "float": 39257.262504,
+          "numeric": "39257.262504"
         },
-        "value": 49705.7615020972,
-        "price": 0.9992208924000001,
+        "value": 39252.68573530823,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -31.64366176481417,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -39.956018222204875,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -25946,8 +26034,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:01:05Z",
+        "updated_at_block": 49999606,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -25992,94 +26080,6 @@
     },
     {
       "type": "positions",
-      "id": "0xaf204776c7245bf4147c2612bf6e5972ee483701-xdai-wsteth/sdai pool 0.3% #10316-deposit",
-      "attributes": {
-        "parent": null,
-        "protocol": "Uniswap V3",
-        "protocol_module": "liquidity_pool",
-        "pool_address": "0x672099254bbbc741893bee2d556ed75ba8b71a37",
-        "group_id": "10bf0c78ca396f5d97abec9d35f44459e473ac46dce67611a6d3976d7db25fba",
-        "name": "wstETH/sDAI Pool 0.3% #10316",
-        "position_type": "deposit",
-        "quantity": {
-          "int": "28343302147501147078363",
-          "decimals": 18,
-          "float": 28343.30214750115,
-          "numeric": "28343.302147501147078363"
-        },
-        "value": 36074.746385955754,
-        "price": 1.2727785280000001,
-        "changes": {
-          "absolute_1d": -0.8437234183220426,
-          "percent_1d": -0.0023387653972140043
-        },
-        "fungible_info": {
-          "name": "Savings xDAI",
-          "symbol": "sDAI",
-          "icon": {
-            "url": "https://cdn.zerion.io/0xaf204776c7245bf4147c2612bf6e5972ee483701.png"
-          },
-          "flags": {
-            "verified": false
-          },
-          "implementations": [
-            {
-              "chain_id": "xdai",
-              "address": "0xaf204776c7245bf4147c2612bf6e5972ee483701",
-              "decimals": 18
-            }
-          ]
-        },
-        "flags": {
-          "displayable": true,
-          "is_trash": false
-        },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
-        "application_metadata": {
-          "name": "Uniswap V3",
-          "icon": {
-            "url": "https://cdn.zerion.io/protocol/icons/uniswap-v3.jpg"
-          },
-          "url": "https://app.uniswap.org/pools"
-        },
-        "receipt": {
-          "nft_info": {
-            "chain_id": "xdai",
-            "contract_address": "0xae8fbe656a77519a7490054274910129c9244fa3",
-            "token_id": "10316"
-          }
-        }
-      },
-      "relationships": {
-        "chain": {
-          "links": {
-            "related": "https://api.zerion.io/v1/chains/xdai"
-          },
-          "data": {
-            "type": "chains",
-            "id": "xdai"
-          }
-        },
-        "dapp": {
-          "data": {
-            "type": "dapps",
-            "id": "uniswap-v3"
-          }
-        },
-        "fungible": {
-          "links": {
-            "related": "https://api.zerion.io/v1/fungibles/0xaf204776c7245bf4147c2612bf6e5972ee483701?currency=usd"
-          },
-          "data": {
-            "type": "fungibles",
-            "id": "0xaf204776c7245bf4147c2612bf6e5972ee483701"
-          }
-        }
-      }
-    },
-    {
-      "type": "positions",
       "id": "0xfc421ad3c883bf9e7c4f42de845c4e4405799e73-xdai-aave v3 lending-deposit",
       "attributes": {
         "parent": null,
@@ -26090,16 +26090,16 @@
         "name": "Aave V3 Lending",
         "position_type": "deposit",
         "quantity": {
-          "int": "26084242340771014000183",
+          "int": "26085586383161240245599",
           "decimals": 18,
-          "float": 26084.242340771016,
-          "numeric": "26084.242340771014000183"
+          "float": 26085.58638316124,
+          "numeric": "26085.586383161240245599"
         },
-        "value": 26061.738199817875,
-        "price": 0.9991372514999999,
+        "value": 26063.61261558848,
+        "price": 0.9991576279999999,
         "changes": {
-          "absolute_1d": -8.521448088184115,
-          "percent_1d": -0.03268647187741891
+          "absolute_1d": -29.601550403727742,
+          "percent_1d": -0.1134453970117244
         },
         "fungible_info": {
           "name": "Gho Token",
@@ -26213,11 +26213,11 @@
           "float": 24454.080939,
           "numeric": "24454.080939"
         },
-        "value": 24440.239929188527,
-        "price": 0.999434,
+        "value": 24437.47661804242,
+        "price": 0.999321,
         "changes": {
-          "absolute_1d": -2.0296887179356418,
-          "percent_1d": -0.00830401083722343
+          "absolute_1d": -2.12750504169162,
+          "percent_1d": -0.008705153450838665
         },
         "fungible_info": {
           "name": "Tether USD",
@@ -26442,16 +26442,16 @@
         "name": "Curve USDC.e/BRLA Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "74950170239180449643375",
+          "int": "74741246117585932587567",
           "decimals": 18,
-          "float": 74950.17023918044,
-          "numeric": "74950.170239180449643375"
+          "float": 74741.24611758594,
+          "numeric": "74741.246117585932587567"
         },
-        "value": 13083.774082904258,
-        "price": 0.1745663024,
+        "value": 13057.944951524913,
+        "price": 0.1747086867,
         "changes": {
-          "absolute_1d": -18.138810619855576,
-          "percent_1d": -0.13844398728082297
+          "absolute_1d": 10.366745370751232,
+          "percent_1d": 0.07945340665489464
         },
         "fungible_info": {
           "name": "BRLA Token",
@@ -26556,16 +26556,16 @@
         "name": "Curve USDC.e/BRLA Pool",
         "position_type": "deposit",
         "quantity": {
-          "int": "12455986860",
+          "int": "12500215242",
           "decimals": 6,
-          "float": 12455.98686,
-          "numeric": "12455.986860"
+          "float": 12500.215242,
+          "numeric": "12500.215242"
         },
-        "value": 12446.282305971876,
-        "price": 0.9992208924000001,
+        "value": 12498.757916906226,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -7.923547202932241,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -12.722711573176639,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -26665,11 +26665,11 @@
           "float": 5.17792869637466,
           "numeric": "5.177928696374659351"
         },
-        "value": 10116.334505393166,
-        "price": 1953.7415632000002,
+        "value": 10230.42106141913,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -77.72452690161663,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 108.47766428540854,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -26762,8 +26762,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -26823,11 +26823,11 @@
           "float": 7203.058326851242,
           "numeric": "7203.058326851242163810"
         },
-        "value": 9167.897974347867,
-        "price": 1.2727785280000001,
+        "value": 9165.916304235969,
+        "price": 1.2725034129,
         "changes": {
-          "absolute_1d": -0.21442064027178276,
-          "percent_1d": -0.0023387653972140043
+          "absolute_1d": -11.029478496133379,
+          "percent_1d": -0.12018681113804552
         },
         "fungible_info": {
           "name": "Savings xDAI",
@@ -26850,8 +26850,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -26908,11 +26908,11 @@
           "float": 8800,
           "numeric": "8800.000000000000000000"
         },
-        "value": 8792.4078132,
-        "price": 0.9991372514999999,
+        "value": 8792.587126399998,
+        "price": 0.9991576279999999,
         "changes": {
-          "absolute_1d": -2.874867599999561,
-          "percent_1d": -0.03268647187741891
+          "absolute_1d": -9.986114160001307,
+          "percent_1d": -0.1134453970117244
         },
         "fungible_info": {
           "name": "Gho Token",
@@ -27011,16 +27011,16 @@
         "name": "wstETH/sDAI Pool 0.3% #10316",
         "position_type": "reward",
         "quantity": {
-          "int": "4010128609946156318",
+          "int": "4046835793680354454",
           "decimals": 18,
-          "float": 4.010128609946157,
-          "numeric": "4.010128609946156318"
+          "float": 4.046835793680354,
+          "numeric": "4.046835793680354454"
         },
-        "value": 7834.754939029248,
-        "price": 1953.7415632000002,
+        "value": 7995.636201935189,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -60.19498670210123,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 84.78125528310011,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -27113,8 +27113,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -27169,16 +27169,16 @@
         "name": "wstETH/sDAI Pool 0.3% #10316",
         "position_type": "reward",
         "quantity": {
-          "int": "5846597013417381220617",
+          "int": "5946656260536229867080",
           "decimals": 18,
-          "float": 5846.597013417381,
-          "numeric": "5846.597013417381220617"
+          "float": 5946.65626053623,
+          "numeric": "5946.656260536229867080"
         },
-        "value": 7441.423140546572,
-        "price": 1.2727785280000001,
+        "value": 7567.140386875503,
+        "price": 1.2725034129,
         "changes": {
-          "absolute_1d": -0.1740414998939741,
-          "percent_1d": -0.0023387653972140043
+          "absolute_1d": -9.105648513907,
+          "percent_1d": -0.12018681113804552
         },
         "fungible_info": {
           "name": "Savings xDAI",
@@ -27201,8 +27201,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -27259,11 +27259,11 @@
           "float": 4992.353654411227,
           "numeric": "4992.353654411226537968"
         },
-        "value": 5780.148761972208,
-        "price": 1.1578003407,
+        "value": 5784.233455808711,
+        "price": 1.1586185307,
         "changes": {
-          "absolute_1d": 0.8138519950362024,
-          "percent_1d": 0.01408210473545779
+          "absolute_1d": 4.084693836503902,
+          "percent_1d": 0.07066762473963983
         },
         "fungible_info": {
           "name": "Frankencoin",
@@ -27357,16 +27357,16 @@
         "name": "wstETH/GNO Pool 0.3% #5847",
         "position_type": "reward",
         "quantity": {
-          "int": "2120352787427824675",
+          "int": "2128118008896106620",
           "decimals": 18,
-          "float": 2.1203527874278247,
-          "numeric": "2.120352787427824675"
+          "float": 2.1281180088961067,
+          "numeric": "2.128118008896106620"
         },
-        "value": 4142.621369444716,
-        "price": 1953.7415632000002,
+        "value": 4204.681944469317,
+        "price": 1975.7748052,
         "changes": {
-          "absolute_1d": -31.828058463365778,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 44.584096163856884,
+          "percent_1d": 1.071707872977501
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -27459,8 +27459,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -27515,16 +27515,16 @@
         "name": "wstETH/GNO Pool 0.3% #5847",
         "position_type": "reward",
         "quantity": {
-          "int": "56729697861146602058",
+          "int": "57132578608183305294",
           "decimals": 18,
-          "float": 56.729697861146605,
-          "numeric": "56.729697861146602058"
+          "float": 57.13257860818331,
+          "numeric": "57.132578608183305294"
         },
-        "value": 3858.8376626664804,
-        "price": 68.02147390440001,
+        "value": 3837.198185813245,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -30.85101316692362,
-          "percent_1d": -0.7931486485949546
+          "absolute_1d": -42.16437811656988,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -27557,8 +27557,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:02:10Z",
+        "updated_at_block": 49999619,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -27615,11 +27615,11 @@
           "float": 1961.1501687572613,
           "numeric": "1961.150168757261313337"
         },
-        "value": 1955.1510808924809,
-        "price": 0.9969410359490309,
+        "value": 1954.9163836247774,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -0.36505607788126326,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -0.20461012078726526,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -27680,11 +27680,11 @@
           "float": 1958.2107239770958,
           "numeric": "1958.210723977095735260"
         },
-        "value": 237.11562060326582,
-        "price": 0.12108789810000001,
+        "value": 237.6864127892814,
+        "price": 0.1213793847,
         "changes": {
-          "absolute_1d": 1.7649081063914878,
-          "percent_1d": 0.7499055718452219
+          "absolute_1d": 0.20162520898361436,
+          "percent_1d": 0.08490026289176278
         },
         "fungible_info": {
           "name": "Balancer",
@@ -27778,16 +27778,16 @@
         "name": "USDC.e/wxDAI Pool 0.01% #5513",
         "position_type": "reward",
         "quantity": {
-          "int": "121739164857638833051",
+          "int": "123603639176265161247",
           "decimals": 18,
-          "float": 121.73916485763883,
-          "numeric": "121.739164857638833051"
+          "float": 123.60363917626516,
+          "numeric": "123.603639176265161247"
         },
-        "value": 121.36676912874431,
-        "price": 0.9969410359490309,
+        "value": 123.21074803488654,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -0.022660999017546146,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -0.012895777153886456,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -27810,8 +27810,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:01:05Z",
+        "updated_at_block": 49999606,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -27866,16 +27866,16 @@
         "name": "USDC.e/wxDAI Pool 0.01% #5513",
         "position_type": "reward",
         "quantity": {
-          "int": "121021197",
+          "int": "121833019",
           "decimals": 6,
-          "float": 121.021197,
-          "numeric": "121.021197"
+          "float": 121.833019,
+          "numeric": "121.833019"
         },
-        "value": 120.92690846565621,
-        "price": 0.9992208924000001,
+        "value": 121.8188152193129,
+        "price": 0.999883416,
         "changes": {
-          "absolute_1d": -0.07698443951191791,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -0.12400157363836684,
+          "percent_1d": -0.10168829694078285
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -27898,8 +27898,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-26T06:01:30Z",
-        "updated_at_block": 49982678,
+        "updated_at": "2026-12-27T06:01:05Z",
+        "updated_at_block": 49999606,
         "application_metadata": {
           "name": "Uniswap V3",
           "icon": {
@@ -27956,11 +27956,11 @@
           "float": 1505.8528777049005,
           "numeric": "1505.852877704900524206"
         },
-        "value": 30.472323936661805,
-        "price": 0.020235923700000002,
+        "value": 31.766045211290386,
+        "price": 0.0210950523,
         "changes": {
-          "absolute_1d": 0.6635792183037275,
-          "percent_1d": 2.2261226515018384
+          "absolute_1d": 1.2541991117562041,
+          "percent_1d": 4.110531718286792
         },
         "fungible_info": {
           "name": "Aura",
@@ -28031,11 +28031,11 @@
           "float": 15.822471821630177,
           "numeric": "15.822471821630176634"
         },
-        "value": 15.809156958432727,
-        "price": 0.9991584840000001,
+        "value": 15.818879645852512,
+        "price": 0.99977297,
         "changes": {
-          "absolute_1d": 0.001386333336069967,
-          "percent_1d": 0.00876994845731005
+          "absolute_1d": -0.01711065045375193,
+          "percent_1d": -0.10804913449424802
         },
         "fungible_info": {
           "name": "xDAI",
@@ -28400,11 +28400,11 @@
           "float": 959235.96,
           "numeric": "959235.960000000000000000"
         },
-        "value": 2611.1754720386784,
-        "price": 0.0027221409339561026,
+        "value": 2610.7001420861175,
+        "price": 0.002721645404209114,
         "changes": {
-          "absolute_1d": 8.613236843802497,
-          "percent_1d": 0.3309521950070726
+          "absolute_1d": -0.4596597343452231,
+          "percent_1d": -0.01760366156161597
         },
         "fungible_info": {
           "name": "OWL Token",
@@ -28463,11 +28463,11 @@
           "float": 294.245,
           "numeric": "294.245000000000000000"
         },
-        "value": 6.311129242089,
-        "price": 0.0214485522,
+        "value": 6.351033277764,
+        "price": 0.0215841672,
         "changes": {
-          "absolute_1d": -0.11495999142599977,
-          "percent_1d": -1.7889572841041645
+          "absolute_1d": 0.1363623428685008,
+          "percent_1d": 2.19420053446151
         },
         "fungible_info": {
           "name": "STAKE",
@@ -28536,11 +28536,11 @@
           "float": 0.0039255849551607,
           "numeric": "0.003925584955160687"
         },
-        "value": 6.124736902891256,
-        "price": 1560.2100000000003,
+        "value": 6.19374868640298,
+        "price": 1577.79,
         "changes": {
-          "absolute_1d": -0.04746032210789064,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 0.06579280384849362,
+          "percent_1d": 1.0736500900046853
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -28807,11 +28807,11 @@
           "float": 0.6040854319448666,
           "numeric": "0.604085431944866564"
         },
-        "value": 6.086781226425423,
-        "price": 10.076027171899998,
+        "value": 6.0002140733181895,
+        "price": 9.93272434,
         "changes": {
-          "absolute_1d": -0.04400106643022905,
-          "percent_1d": -0.7177072081242297
+          "absolute_1d": -0.08656715310723317,
+          "percent_1d": -1.4222156158891774
         },
         "fungible_info": {
           "name": "Compound",
@@ -28938,11 +28938,11 @@
           "float": 42.2129,
           "numeric": "42.212900000000000000"
         },
-        "value": 4.99144436847056,
-        "price": 0.11824452640000001,
+        "value": 4.897356356478599,
+        "price": 0.11601563399999998,
         "changes": {
-          "absolute_1d": 0.024213083047761152,
-          "percent_1d": 0.4874563243877583
+          "absolute_1d": -0.09357663647878134,
+          "percent_1d": -1.874932735238588
         },
         "fungible_info": {
           "name": "LQTY",
@@ -29008,11 +29008,11 @@
           "float": 37422.03,
           "numeric": "37422.030000000000000000"
         },
-        "value": 2.3922004281663636,
-        "price": 6.392492412e-05,
+        "value": 2.418587753826847,
+        "price": 6.463005224e-05,
         "changes": {
-          "absolute_1d": -0.022067377411244316,
-          "percent_1d": -0.9140401640722162
+          "absolute_1d": 0.027460604449695225,
+          "percent_1d": 1.1484376502875815
         },
         "fungible_info": {
           "name": "Bankless Token",
@@ -29078,16 +29078,16 @@
         "name": "Asset",
         "position_type": "wallet",
         "quantity": {
-          "int": "681714172338416",
+          "int": "681756588719969",
           "decimals": 18,
-          "float": 0.0006817141723384,
-          "numeric": "0.000681714172338416"
+          "float": 0.00068175658872,
+          "numeric": "0.000681756588719969"
         },
-        "value": 1.0626903582828582,
-        "price": 1558.8503237913003,
+        "value": 1.0749986983587572,
+        "price": 1576.8072009059997,
         "changes": {
-          "absolute_1d": -0.008559129219983808,
-          "percent_1d": -0.7989856069789747
+          "absolute_1d": 0.011463623293216152,
+          "percent_1d": 1.0778791938300447
         },
         "fungible_info": {
           "name": "Lido Staked ETH",
@@ -29110,8 +29110,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-25T21:47:59Z",
-        "updated_at_block": 26710150
+        "updated_at": "2026-12-26T21:41:47Z",
+        "updated_at_block": 26717268
       },
       "relationships": {
         "chain": {
@@ -29151,11 +29151,11 @@
           "float": 0.005828,
           "numeric": "0.005828"
         },
-        "value": 0.005826490548,
-        "price": 0.999741,
+        "value": 0.005826304052,
+        "price": 0.999709,
         "changes": {
-          "absolute_1d": -1.6318400000020494e-07,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -2.0398000000025618e-07,
+          "percent_1d": -0.003500896229435835
         },
         "fungible_info": {
           "name": "USDC",
@@ -29685,11 +29685,11 @@
           "float": 856083.385726,
           "numeric": "856083.385726"
         },
-        "value": 855861.6601290969,
-        "price": 0.999741,
+        "value": 855834.2654607537,
+        "price": 0.999709,
         "changes": {
-          "absolute_1d": -23.970334800425917,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -29.96291850041598,
+          "percent_1d": -0.003500896229435835
         },
         "fungible_info": {
           "name": "USDC",
@@ -29991,11 +29991,11 @@
           "float": 66717.86,
           "numeric": "66717.860000000000000000"
         },
-        "value": 71228.31403334506,
-        "price": 1.0676048967,
+        "value": 71310.86957910545,
+        "price": 1.0688422797000001,
         "changes": {
-          "absolute_1d": -217.3125662751845,
-          "percent_1d": -0.30416496658780545
+          "absolute_1d": -6.954229388516978,
+          "percent_1d": -0.009751039806249473
         },
         "fungible_info": {
           "name": "Monerium EURe",
@@ -30086,11 +30086,11 @@
           "float": 84210.5263157895,
           "numeric": "84210.526315789500000000"
         },
-        "value": 3.4383743747368434,
-        "price": 4.08306957e-05,
+        "value": 3.4771390315789477,
+        "price": 4.129102599999999e-05,
         "changes": {
-          "absolute_1d": -0.026643814736841076,
-          "percent_1d": -0.7689372257202565
+          "absolute_1d": 0.036957549473684015,
+          "percent_1d": 1.074290692683677
         },
         "fungible_info": {
           "name": "Connext",
@@ -30176,11 +30176,11 @@
           "float": 1,
           "numeric": "1.00000000"
         },
-        "value": 0.0004218208758,
-        "price": 0.0004218208758,
+        "value": 0.00040560405308999995,
+        "price": 0.00040560405308999995,
         "changes": {
-          "absolute_1d": 2.5560747000000585e-06,
-          "percent_1d": 0.6096564017045614
+          "absolute_1d": -1.6546850840000005e-05,
+          "percent_1d": -3.91965306385883
         },
         "fungible_info": {
           "name": "HEX",
@@ -30249,11 +30249,11 @@
           "float": 158750.3076923077,
           "numeric": "158750.3076923076923078"
         },
-        "value": 24981.389839567117,
-        "price": 0.15736278060000003,
+        "value": 24247.772600158805,
+        "price": 0.1527415786,
         "changes": {
-          "absolute_1d": -355.821733159195,
-          "percent_1d": -1.4043444841507768
+          "absolute_1d": -724.8848771081102,
+          "percent_1d": -2.9027142096029857
         },
         "fungible_info": {
           "name": "BZZ",
@@ -30321,11 +30321,11 @@
           "float": 143591.360819,
           "numeric": "143591.3608190000000006"
         },
-        "value": 22595.93580861574,
-        "price": 0.15736278060000003,
+        "value": 21929.27193503915,
+        "price": 0.15271999519999999,
         "changes": {
-          "absolute_1d": -321.84458484535935,
-          "percent_1d": -1.4043444841507768
+          "absolute_1d": -680.7811300111825,
+          "percent_1d": -3.0109665291476295
         },
         "fungible_info": {
           "name": "BZZ",
@@ -30394,11 +30394,11 @@
           "float": 608711.39919345,
           "numeric": "608711.3991934500000000"
         },
-        "value": 95788.5183599979,
-        "price": 0.15736278060000003,
+        "value": 92962.40196300896,
+        "price": 0.15271999519999999,
         "changes": {
-          "absolute_1d": -1364.3611039455427,
-          "percent_1d": -1.4043444841507768
+          "absolute_1d": -2885.962162556316,
+          "percent_1d": -3.0109665291476295
         },
         "fungible_info": {
           "name": "BZZ",
@@ -30466,11 +30466,11 @@
           "float": 107716.491225,
           "numeric": "107716.4912250000000000"
         },
-        "value": 16959.475289591563,
-        "price": 0.1574454858,
+        "value": 16452.78691095955,
+        "price": 0.1527415786,
         "changes": {
-          "absolute_1d": -220.67082609560384,
-          "percent_1d": -1.2844525570950172
+          "absolute_1d": -491.8545144207892,
+          "percent_1d": -2.9027142096029857
         },
         "fungible_info": {
           "name": "BZZ",
@@ -30538,11 +30538,11 @@
           "float": 16299590.394547166,
           "numeric": "16299590.394547166515106071"
         },
-        "value": 1872434.9685930214,
-        "price": 0.1148761977,
+        "value": 1788735.1326631897,
+        "price": 0.1097411094,
         "changes": {
-          "absolute_1d": 34918.41201727674,
-          "percent_1d": 1.9003046199675078
+          "absolute_1d": -82893.39087563497,
+          "percent_1d": -4.428944624059394
         },
         "fungible_info": {
           "name": "CoW Protocol",
@@ -30628,11 +30628,11 @@
           "float": 631.862475538579,
           "numeric": "631.862475538579067996"
         },
-        "value": 1235180.4335683957,
-        "price": 1954.82479398,
+        "value": 1248477.839471753,
+        "price": 1975.86957258,
         "changes": {
-          "absolute_1d": -9028.768479786813,
-          "percent_1d": -0.7256632136238839
+          "absolute_1d": 13297.405903357081,
+          "percent_1d": 1.0765557437581341
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -30763,11 +30763,11 @@
           "float": 155.37841641344292,
           "numeric": "155.378416413442922940"
         },
-        "value": 242318.55720086367,
-        "price": 1559.5380799614002,
+        "value": 245083.27463497577,
+        "price": 1577.3315257817999,
         "changes": {
-          "absolute_1d": -1890.4539282208716,
-          "percent_1d": -0.7741130925023931
+          "absolute_1d": 2637.3620031735627,
+          "percent_1d": 1.0878145869915645
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -31048,11 +31048,11 @@
           "float": 2347.0361519612097,
           "numeric": "2347.036151961209616476"
         },
-        "value": 159648.85836331284,
-        "price": 68.02147390440001,
+        "value": 157634.10445916204,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -1276.3763241720444,
-          "percent_1d": -0.7931486485949546
+          "absolute_1d": -1732.1346624879516,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -31123,11 +31123,11 @@
           "float": 127817.290616,
           "numeric": "127817.290616"
         },
-        "value": 127784.18593773045,
-        "price": 0.999741,
+        "value": 127779.32888068704,
+        "price": 0.999703,
         "changes": {
-          "absolute_1d": -3.5788841372559546,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -5.240508915259852,
+          "percent_1d": -0.004101049868765472
         },
         "fungible_info": {
           "name": "USDC",
@@ -31429,11 +31429,11 @@
           "float": 70.09119346384124,
           "numeric": "70.091193463841241264"
         },
-        "value": 109356.98095421975,
-        "price": 1560.2100000000003,
+        "value": 110589.88504724868,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -847.4025289777928,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 1175.429314388588,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -31659,11 +31659,11 @@
           "float": 622357.503048246,
           "numeric": "622357.503048246029519202"
         },
-        "value": 35266.13000729754,
-        "price": 0.056665389,
+        "value": 34152.201687865636,
+        "price": 0.054875536200000005,
         "changes": {
-          "absolute_1d": -352.46034705881175,
-          "percent_1d": -0.9895404156995302
+          "absolute_1d": -1113.9283194319069,
+          "percent_1d": -3.1586349826346227
         },
         "fungible_info": {
           "name": "Safe Token",
@@ -31734,11 +31734,11 @@
           "float": 1050439.994,
           "numeric": "1050439.994000000000000000"
         },
-        "value": 14700.995637857499,
-        "price": 0.013995083700000003,
+        "value": 14813.446394699191,
+        "price": 0.0141021348,
         "changes": {
-          "absolute_1d": -213.01378931528416,
-          "percent_1d": -1.428279835516133
+          "absolute_1d": 119.0464695640203,
+          "percent_1d": 0.8101485611561987
         },
         "fungible_info": {
           "name": "Graph Token",
@@ -31817,11 +31817,11 @@
           "float": 6.685081916175094,
           "numeric": "6.685081916175094569"
         },
-        "value": 10430.131656435547,
-        "price": 1560.2100000000003,
+        "value": 10547.722247341064,
+        "price": 1577.7999999999997,
         "changes": {
-          "absolute_1d": -80.82264036655215,
-          "percent_1d": -0.7689372257202454
+          "absolute_1d": 112.10882373425375,
+          "percent_1d": 1.0742906926836548
         },
         "fungible_info": {
           "name": "Ethereum",
@@ -32085,11 +32085,11 @@
           "float": 1086356.7709281633,
           "numeric": "1086356.770928163302362695"
         },
-        "value": 2594.6283304866456,
-        "price": 0.0023883758999999997,
+        "value": 2622.5021811507977,
+        "price": 0.002414034,
         "changes": {
-          "absolute_1d": -18.73215843679145,
-          "percent_1d": -0.7167843286904563
+          "absolute_1d": 27.873850664152087,
+          "percent_1d": 1.074290692683677
         },
         "fungible_info": {
           "name": "StakeWise",
@@ -32150,11 +32150,11 @@
           "float": 0.2365040137054358,
           "numeric": "0.236504013705435798"
         },
-        "value": 462.32390986717166,
-        "price": 1954.82479398,
+        "value": 467.3010844736139,
+        "price": 1975.86957258,
         "changes": {
-          "absolute_1d": -3.3794378792104,
-          "percent_1d": -0.7256632136238839
+          "absolute_1d": 4.9771746064421905,
+          "percent_1d": 1.0765557437581341
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -32285,11 +32285,11 @@
           "float": 128697.38775901655,
           "numeric": "128697.387759016548062892"
         },
-        "value": 350.33242731204,
-        "price": 0.0027221409339561026,
+        "value": 350.2686539280457,
+        "price": 0.002721645404209114,
         "changes": {
-          "absolute_1d": 1.1556083468212819,
-          "percent_1d": 0.3309521950070726
+          "absolute_1d": -0.06167096474183609,
+          "percent_1d": -0.01760366156161597
         },
         "fungible_info": {
           "name": "OWL Token",
@@ -32348,11 +32348,11 @@
           "float": 10,
           "numeric": "10.000000000000000000"
         },
-        "value": 257.5240727453465,
-        "price": 25.752407274534647,
+        "value": 256.85591268413066,
+        "price": 25.685591268413067,
         "changes": {
-          "absolute_1d": -2.476619923803355,
-          "percent_1d": -0.9525435868568466
+          "absolute_1d": -0.6714627316112001,
+          "percent_1d": -0.26073450658486985
         },
         "fungible_info": {
           "name": "Ethersocks",
@@ -32411,11 +32411,11 @@
           "float": 1092.4392191595027,
           "numeric": "1092.439219159502729039"
         },
-        "value": 239.48242988874816,
-        "price": 0.2192180816,
+        "value": 236.29526075261035,
+        "price": 0.21630060199999998,
         "changes": {
-          "absolute_1d": -0.21453692815185832,
-          "percent_1d": -0.08950339714383082
+          "absolute_1d": -3.2183931246558473,
+          "percent_1d": -1.3437201063723259
         },
         "fungible_info": {
           "name": "Lido DAO Token",
@@ -32491,11 +32491,11 @@
           "float": 798866.2216302056,
           "numeric": "798866.221630205671347733"
         },
-        "value": 135.91233993278988,
-        "price": 0.00017013153924,
+        "value": 139.20207947747903,
+        "price": 0.00017424954981,
         "changes": {
-          "absolute_1d": 0.22925570443305787,
-          "percent_1d": 0.1689641017057264
+          "absolute_1d": 3.218308058706583,
+          "percent_1d": 2.366685395712076
         },
         "fungible_info": {
           "name": "Hop",
@@ -32586,11 +32586,11 @@
           "float": 1.451701794242807,
           "numeric": "1.451701794242806958"
         },
-        "value": 135.62682610640869,
-        "price": 93.42609249660002,
+        "value": 137.13796509764293,
+        "price": 94.467035614,
         "changes": {
-          "absolute_1d": -2.084190558716557,
-          "percent_1d": -1.513452307003671
+          "absolute_1d": 1.4052307900396386,
+          "percent_1d": 1.035292479156169
         },
         "fungible_info": {
           "name": "Aave",
@@ -32696,11 +32696,11 @@
           "float": 121.78658679721663,
           "numeric": "121.786586797216623963"
         },
-        "value": 125.18338813926924,
-        "price": 1.0278914241,
+        "value": 122.47115214883917,
+        "price": 1.0056210241999999,
         "changes": {
-          "absolute_1d": -1.843964609188646,
-          "percent_1d": -1.451627991366633
+          "absolute_1d": -2.7024000794273064,
+          "percent_1d": -2.1589225769507725
         },
         "fungible_info": {
           "name": "Rocket Pool Protocol",
@@ -32774,11 +32774,11 @@
           "float": 1992.1850771293405,
           "numeric": "1992.185077129340405445"
         },
-        "value": 112.88794235552908,
-        "price": 0.056665389,
+        "value": 109.32222431711092,
+        "price": 0.054875536200000005,
         "changes": {
-          "absolute_1d": -1.1282361669157126,
-          "percent_1d": -0.9895404156995302
+          "absolute_1d": -3.5657180384181544,
+          "percent_1d": -3.1586349826346227
         },
         "fungible_info": {
           "name": "Safe Token",
@@ -32865,11 +32865,11 @@
           "float": 1968214.175077675,
           "numeric": "1968214.175077674897119343"
         },
-        "value": 94.31473284912896,
-        "price": 4.7918937909999995e-05,
+        "value": 95.160253036383,
+        "price": 4.8348525399999994e-05,
         "changes": {
-          "absolute_1d": 0.6869095222840969,
-          "percent_1d": 0.7336596087320846
+          "absolute_1d": 0.5966524359826053,
+          "percent_1d": 0.6309535933428423
         },
         "fungible_info": {
           "name": "Azuro",
@@ -32946,11 +32946,11 @@
           "float": 1193.0977312765756,
           "numeric": "1193.097731276575660692"
         },
-        "value": 67.60734705780462,
-        "price": 0.056665389,
+        "value": 65.4718777428056,
+        "price": 0.054875536200000005,
         "changes": {
-          "absolute_1d": -0.6756882312515842,
-          "percent_1d": -0.9895404156995302
+          "absolute_1d": -2.135469314999014,
+          "percent_1d": -3.1586349826346227
         },
         "fungible_info": {
           "name": "Safe Token",
@@ -33034,11 +33034,11 @@
           "float": 511.0047241056386,
           "numeric": "511.004724105638597027"
         },
-        "value": 16.184676016116224,
-        "price": 0.031672263,
+        "value": 16.133225454369175,
+        "price": 0.0315715779,
         "changes": {
-          "absolute_1d": 0.2682774801554615,
-          "percent_1d": 1.6855413588025447
+          "absolute_1d": -0.07591062047391972,
+          "percent_1d": -0.46831996550226185
         },
         "fungible_info": {
           "name": "OMG Network",
@@ -33099,11 +33099,11 @@
           "float": 4681.7624011442485,
           "numeric": "4681.762401144248451023"
         },
-        "value": 12.417705277011756,
-        "price": 0.002652357,
+        "value": 12.185424317241386,
+        "price": 0.0026027430000000002,
         "changes": {
-          "absolute_1d": 0.05099843783566804,
-          "percent_1d": 0.4123849501640242
+          "absolute_1d": -0.2267096625130094,
+          "percent_1d": -1.8265163982502775
         },
         "fungible_info": {
           "name": "Ankr Network",
@@ -33219,11 +33219,11 @@
           "float": 188.3292167352998,
           "numeric": "188.329216735299800000"
         },
-        "value": 10.680834175267861,
-        "price": 0.05671363350000001,
+        "value": 10.53679142132934,
+        "price": 0.055948788,
         "changes": {
-          "absolute_1d": -0.13606512831760753,
-          "percent_1d": -1.2578940091686475
+          "absolute_1d": -0.14083665618573704,
+          "percent_1d": -1.3189882168897604
         },
         "fungible_info": {
           "name": "Matic Token",
@@ -33289,11 +33289,11 @@
           "float": 140,
           "numeric": "140.000000000000000000"
         },
-        "value": 9.593419248,
-        "price": 0.0685244232,
+        "value": 9.697158799999999,
+        "price": 0.06926542,
         "changes": {
-          "absolute_1d": 0.15678910800000168,
-          "percent_1d": 1.6614946826770671
+          "absolute_1d": 0.09651209400000127,
+          "percent_1d": 1.0052665925065707
         },
         "fungible_info": {
           "name": "Basic Attention Token",
@@ -33369,11 +33369,11 @@
           "float": 7800,
           "numeric": "7800.000000000000000000"
         },
-        "value": 7.397634688938,
-        "price": 0.00094841470371,
+        "value": 7.402738864715999,
+        "price": 0.0009490690852199999,
         "changes": {
-          "absolute_1d": -0.043940143961998857,
-          "percent_1d": -0.5904683477445549
+          "absolute_1d": 0.002376744161999511,
+          "percent_1d": 0.032116592719133585
         },
         "fungible_info": {
           "name": "ParaSwap",
@@ -33449,11 +33449,11 @@
           "float": 58.44090183315819,
           "numeric": "58.440901833158192879"
         },
-        "value": 7.080205156726404,
-        "price": 0.12115153829999999,
+        "value": 7.093565664407621,
+        "price": 0.12138015399999998,
         "changes": {
-          "absolute_1d": 0.0563911631745313,
-          "percent_1d": 0.8028567275030429
+          "absolute_1d": 0.006062267602128912,
+          "percent_1d": 0.08553459889502069
         },
         "fungible_info": {
           "name": "Balancer",
@@ -33549,11 +33549,11 @@
           "float": 940.3468145277117,
           "numeric": "940.346814527711617821"
         },
-        "value": 0.7496344183604028,
-        "price": 0.0007971892995,
+        "value": 0.6417806599109468,
+        "price": 0.00068249357577,
         "changes": {
-          "absolute_1d": 0.031561865648842446,
-          "percent_1d": 4.395358871420396
+          "absolute_1d": -0.10904335101409202,
+          "percent_1d": -14.523157148337217
         },
         "fungible_info": {
           "name": "StaFi",
@@ -33614,11 +33614,11 @@
           "float": 1842,
           "numeric": "1842.000000000000000000"
         },
-        "value": 0.12375220803587998,
-        "price": 6.718360914e-05,
+        "value": 0.12332044408319999,
+        "price": 6.69492096e-05,
         "changes": {
-          "absolute_1d": -0.00010568043972000729,
-          "percent_1d": -0.08532394748584915
+          "absolute_1d": -0.0005237773050000005,
+          "percent_1d": -0.4229323735325363
         },
         "fungible_info": {
           "name": "ZIK coin",
@@ -33679,11 +33679,11 @@
           "float": 5798,
           "numeric": "5798.000000000000000000"
         },
-        "value": 0.05322553238912001,
-        "price": 9.17998144e-06,
+        "value": 0.053812317819520006,
+        "price": 9.28118624e-06,
         "changes": {
-          "absolute_1d": -0.00218270325207999,
-          "percent_1d": -3.9393119575476865
+          "absolute_1d": 0.000584257560380004,
+          "percent_1d": 1.0976495433715927
         },
         "fungible_info": {
           "name": "DappRadar",
@@ -33754,11 +33754,11 @@
           "float": 2.1370254779641695,
           "numeric": "2.137025477964169532"
         },
-        "value": 0.04581055694168596,
-        "price": 0.021436598400000003,
+        "value": 0.04612591522703855,
+        "price": 0.0215841672,
         "changes": {
-          "absolute_1d": -0.0008604703168665975,
-          "percent_1d": -1.8436926877561155
+          "absolute_1d": 0.000990364495386066,
+          "percent_1d": 2.19420053446151
         },
         "fungible_info": {
           "name": "STAKE",
@@ -33824,11 +33824,11 @@
           "float": 0.0075570108443763,
           "numeric": "0.007557010844376285"
         },
-        "value": 0.007684265856645233,
-        "price": 1.0168393316999997,
+        "value": 0.00774022791223037,
+        "price": 1.0242446479999998,
         "changes": {
-          "absolute_1d": -6.878498051114592e-05,
-          "percent_1d": -0.8871988841024359
+          "absolute_1d": 4.7940285551024454e-05,
+          "percent_1d": 0.6232253378663621
         },
         "fungible_info": {
           "name": "LUSD Stablecoin",
@@ -33914,11 +33914,11 @@
           "float": 0.0019122477765712,
           "numeric": "0.001912247776571196"
         },
-        "value": 0.0031817199193784227,
-        "price": 1.6638638352,
+        "value": 0.003230154946530339,
+        "price": 1.6891926799999997,
         "changes": {
-          "absolute_1d": -0.0004461365674707082,
-          "percent_1d": -12.297525249081364
+          "absolute_1d": 2.2630925420232244e-05,
+          "percent_1d": 0.7055574727200309
         },
         "fungible_info": {
           "name": "Rai Reflex Index",
@@ -34004,11 +34004,11 @@
           "float": 1,
           "numeric": "1.00000000"
         },
-        "value": 0.0004215796634700001,
-        "price": 0.0004215796634700001,
+        "value": 0.00040560405308999995,
+        "price": 0.00040560405308999995,
         "changes": {
-          "absolute_1d": 2.314862370000068e-06,
-          "percent_1d": 0.5521241859385073
+          "absolute_1d": -1.6546850840000005e-05,
+          "percent_1d": -3.91965306385883
         },
         "fungible_info": {
           "name": "HEX",
@@ -34074,11 +34074,11 @@
           "float": 0.0001,
           "numeric": "0.000100000000000000"
         },
-        "value": 9.987208224000002e-05,
-        "price": 0.9987208224,
+        "value": 9.99094516e-05,
+        "price": 0.9990945159999999,
         "changes": {
-          "absolute_1d": -6.173345999999536e-08,
-          "percent_1d": -0.06177434491775324
+          "absolute_1d": -1.1978977000001191e-07,
+          "percent_1d": -0.11975475206986719
         },
         "fungible_info": {
           "name": "USDtb",
@@ -34144,11 +34144,11 @@
           "float": 9.7361241e-09,
           "numeric": "0.000000009736124092"
         },
-        "value": 9.512573541164592e-06,
-        "price": 977.0390610552,
+        "value": 9.711377340267559e-06,
+        "price": 997.4582542807999,
         "changes": {
-          "absolute_1d": -1.716885275759307e-07,
-          "percent_1d": -1.772861229459266
+          "absolute_1d": 2.0657972024680081e-07,
+          "percent_1d": 2.173425763549819
         },
         "fungible_info": {
           "name": "Maker",
@@ -34224,11 +34224,11 @@
           "float": 952.9207747033914,
           "numeric": "952.920774703391434237"
         },
-        "value": 2.546059300256801e-08,
-        "price": 2.6718478260160652e-11,
+        "value": 2.575032866502625e-08,
+        "price": 2.7022528366055787e-11,
         "changes": {
-          "absolute_1d": -2.2064547866979823e-10,
-          "percent_1d": -0.8591699299509981
+          "absolute_1d": 2.6672511680416924e-10,
+          "percent_1d": 1.0466538466565423
         },
         "fungible_info": {
           "name": "BigMouthFrog",
@@ -34290,11 +34290,11 @@
           "float": 8.3e-15,
           "numeric": "0.000000000000008259"
         },
-        "value": 8.25883482e-15,
-        "price": 0.99998,
+        "value": 8.259e-15,
+        "price": 1,
         "changes": {
-          "absolute_1d": -1.651800000002375e-19,
-          "percent_1d": -0.002000000000002
+          "absolute_1d": 1.651800000002375e-19,
+          "percent_1d": 0.002000040000793568
         },
         "fungible_info": {
           "name": "Dai Stablecoin",
@@ -34458,11 +34458,11 @@
           "float": 0,
           "numeric": "0.000000000000000001"
         },
-        "value": 1.5588503237913004e-15,
-        "price": 1558.8503237913003,
+        "value": 1.5768072009059998e-15,
+        "price": 1576.8072009059997,
         "changes": {
-          "absolute_1d": -1.2555304799699547e-17,
-          "percent_1d": -0.7989856069789747
+          "absolute_1d": 1.68148331572999e-17,
+          "percent_1d": 1.0778791938300447
         },
         "fungible_info": {
           "name": "Lido Staked ETH",
@@ -34485,8 +34485,8 @@
           "displayable": true,
           "is_trash": false
         },
-        "updated_at": "2026-12-25T12:40:59Z",
-        "updated_at_block": 26707437
+        "updated_at": "2026-12-26T12:35:35Z",
+        "updated_at_block": 26714560
       },
       "relationships": {
         "chain": {
@@ -34939,11 +34939,11 @@
           "float": 951332.003783,
           "numeric": "951332.003783"
         },
-        "value": 950590.8137887296,
-        "price": 0.9992208924000001,
+        "value": 950989.9145931592,
+        "price": 0.9996404103,
         "changes": {
-          "absolute_1d": -605.1647390413564,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -1199.4442421627464,
+          "percent_1d": -0.12596698661176964
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -35004,11 +35004,11 @@
           "float": 10702.05622897204,
           "numeric": "10702.056228972039812942"
         },
-        "value": 727969.6385024432,
-        "price": 68.02147390440001,
+        "value": 718782.7286409375,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -5820.042941905092,
-          "percent_1d": -0.7931486485949546
+          "absolute_1d": -7898.217732439865,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -35079,11 +35079,11 @@
           "float": 156.9274239785613,
           "numeric": "156.927423978561310072"
         },
-        "value": 306595.63063282357,
-        "price": 1953.7415632000002,
+        "value": 310068.12214260036,
+        "price": 1975.86957258,
         "changes": {
-          "absolute_1d": -2355.5963208150933,
-          "percent_1d": -0.7624492526027704
+          "absolute_1d": 3302.5028938971227,
+          "percent_1d": 1.0765557437581341
         },
         "fungible_info": {
           "name": "Lido Wrapped Staked ETH",
@@ -35214,11 +35214,11 @@
           "float": 64021.510342178844,
           "numeric": "64021.510342178846805924"
         },
-        "value": 63967.63521688175,
-        "price": 0.9991584840000001,
+        "value": 64006.97553868587,
+        "price": 0.99977297,
         "changes": {
-          "absolute_1d": 5.609436693172029,
-          "percent_1d": 0.00876994845731005
+          "absolute_1d": -69.2337895959281,
+          "percent_1d": -0.10804913449424802
         },
         "fungible_info": {
           "name": "xDAI",
@@ -35279,11 +35279,11 @@
           "float": 152287.76917020493,
           "numeric": "152287.769170204920771224"
         },
-        "value": 17494.239878488424,
-        "price": 0.1148761977,
+        "value": 16713.851911205882,
+        "price": 0.109751768,
         "changes": {
-          "absolute_1d": 326.2442147537695,
-          "percent_1d": 1.9003046199675078
+          "absolute_1d": -789.8969983348507,
+          "percent_1d": -4.512730400881737
         },
         "fungible_info": {
           "name": "CoW Protocol",
@@ -35369,11 +35369,11 @@
           "float": 1533.9061566345847,
           "numeric": "1533.906156634584716815"
         },
-        "value": 1639.4724321665815,
-        "price": 1.0688218605000002,
+        "value": 1640.6896423826645,
+        "price": 1.0696153968000002,
         "changes": {
-          "absolute_1d": -3.7806867630806664,
-          "percent_1d": -0.2300733051730508
+          "absolute_1d": -0.530402967496002,
+          "percent_1d": -0.03231760232266234
         },
         "fungible_info": {
           "name": "Monerium EURe (OLD)",
@@ -35444,11 +35444,11 @@
           "float": 1533.9061566345847,
           "numeric": "1533.906156634584716815"
         },
-        "value": 1637.6057239013599,
-        "price": 1.0676048967,
+        "value": 1639.503753303175,
+        "price": 1.0688422797000001,
         "changes": {
-          "absolute_1d": -4.996219652782202,
-          "percent_1d": -0.30416496658780545
+          "absolute_1d": -0.15988425398677464,
+          "percent_1d": -0.009751039806249473
         },
         "fungible_info": {
           "name": "Monerium EURe",
@@ -35539,11 +35539,11 @@
           "float": 0.9287363926682464,
           "numeric": "0.928736392668246381"
         },
-        "value": 1448.399770612114,
-        "price": 1559.5380799614002,
+        "value": 1464.9344759616943,
+        "price": 1577.3415228759998,
         "changes": {
-          "absolute_1d": -11.299724905996982,
-          "percent_1d": -0.7741130925023931
+          "absolute_1d": 15.773469482676774,
+          "percent_1d": 1.0884552794448332
         },
         "fungible_info": {
           "name": "Wrapped Ether",
@@ -35824,11 +35824,11 @@
           "float": 415.140260405428,
           "numeric": "415.140260405428044186"
         },
-        "value": 413.8703612727379,
-        "price": 0.9969410359490309,
+        "value": 413.82068007729293,
+        "price": 0.9968213626718682,
         "changes": {
-          "absolute_1d": -0.07727581377929482,
-          "percent_1d": -0.018668016641720797
+          "absolute_1d": -0.04331228693160938,
+          "percent_1d": -0.010465343139465233
         },
         "fungible_info": {
           "name": "Wrapped xDAI",
@@ -35889,11 +35889,11 @@
           "float": 1151.2382311930508,
           "numeric": "1151.238231193050764048"
         },
-        "value": 139.40101762752838,
-        "price": 0.12108789810000001,
+        "value": 139.7374737929001,
+        "price": 0.12138015399999998,
         "changes": {
-          "absolute_1d": 1.0375950155628857,
-          "percent_1d": 0.7499055718452219
+          "absolute_1d": 0.11942174080780887,
+          "percent_1d": 0.08553459889502069
         },
         "fungible_info": {
           "name": "Balancer",
@@ -35989,11 +35989,11 @@
           "float": 132.170183,
           "numeric": "132.170183"
         },
-        "value": 132.135950922603,
-        "price": 0.999741,
+        "value": 132.131721476747,
+        "price": 0.999709,
         "changes": {
-          "absolute_1d": -0.0037007651240230643,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -0.004625956404993303,
+          "percent_1d": -0.003500896229435835
         },
         "fungible_info": {
           "name": "USDC",
@@ -36295,11 +36295,11 @@
           "float": 49.912772,
           "numeric": "49.912772"
         },
-        "value": 49.884521371048,
-        "price": 0.999434,
+        "value": 49.878881227811995,
+        "price": 0.999321,
         "changes": {
-          "absolute_1d": -0.004142760075993124,
-          "percent_1d": -0.00830401083722343
+          "absolute_1d": -0.0043424111639964735,
+          "percent_1d": -0.008705153450838665
         },
         "fungible_info": {
           "name": "Tether USD",
@@ -36526,11 +36526,11 @@
           "float": 2190.8536139902694,
           "numeric": "2190.853613990269579893"
         },
-        "value": 44.33394657057636,
-        "price": 0.020235923700000002,
+        "value": 46.21617156876876,
+        "price": 0.0210950523,
         "changes": {
-          "absolute_1d": 0.9654362322601742,
-          "percent_1d": 2.2261226515018384
+          "absolute_1d": 1.8247245114956954,
+          "percent_1d": 4.110531718286792
         },
         "fungible_info": {
           "name": "Aura",
@@ -36601,11 +36601,11 @@
           "float": 178342.9716106438,
           "numeric": "178342.971610643819100098"
         },
-        "value": 30.341764272754453,
-        "price": 0.00017013153924,
+        "value": 31.076182514932295,
+        "price": 0.00017424954981,
         "changes": {
-          "absolute_1d": 0.051180213257545404,
-          "percent_1d": 0.1689641017057264
+          "absolute_1d": 0.7184715127608676,
+          "percent_1d": 2.366685395712076
         },
         "fungible_info": {
           "name": "Hop",
@@ -36696,11 +36696,11 @@
           "float": 1163.1381150980237,
           "numeric": "1163.138115098023726011"
         },
-        "value": 8.601590602227319,
-        "price": 0.007395158400000001,
+        "value": 8.33175209725712,
+        "price": 0.0071631666,
         "changes": {
-          "absolute_1d": 0.3354052984011435,
-          "percent_1d": 4.0575584271731024
+          "absolute_1d": -0.2746350539292397,
+          "percent_1d": -3.1910608842571353
         },
         "fungible_info": {
           "name": "HOPR Token",
@@ -36766,11 +36766,11 @@
           "float": 150.7745254,
           "numeric": "150.774525400000000000"
         },
-        "value": 8.539209178558327,
-        "price": 0.05663562300000001,
+        "value": 8.281022127390738,
+        "price": 0.054923217999999996,
         "changes": {
-          "absolute_1d": -0.08987624226736024,
-          "percent_1d": -1.0415500355396956
+          "absolute_1d": -0.26502864126449666,
+          "percent_1d": -3.101182621527998
         },
         "fungible_info": {
           "name": "Safe Token",
@@ -37565,11 +37565,11 @@
           "float": 2346919.86,
           "numeric": "2346919.860000"
         },
-        "value": 2345091.3569004834,
-        "price": 0.9992208924000001,
+        "value": 2346075.9317916185,
+        "price": 0.9996404103,
         "changes": {
-          "absolute_1d": -1492.9311102540232,
-          "percent_1d": -0.06362145685036014
+          "absolute_1d": -2959.008528779261,
+          "percent_1d": -0.12596698661176964
         },
         "fungible_info": {
           "name": "USDC (Gnosis)",
@@ -37630,11 +37630,11 @@
           "float": 534335.9331836439,
           "numeric": "534335.933183643861238556"
         },
-        "value": 571109.926237346,
-        "price": 1.0688218605000002,
+        "value": 571533.9411967216,
+        "price": 1.0696153968000002,
         "changes": {
-          "absolute_1d": -1317.001552466536,
-          "percent_1d": -0.2300733051730508
+          "absolute_1d": -184.76577812444884,
+          "percent_1d": -0.03231760232266234
         },
         "fungible_info": {
           "name": "Monerium EURe (OLD)",
@@ -37705,11 +37705,11 @@
           "float": 534335.9331836439,
           "numeric": "534335.933183643861238556"
         },
-        "value": 570459.6587496222,
-        "price": 1.0676048967,
+        "value": 571113.336957041,
+        "price": 1.0688282436,
         "changes": {
-          "absolute_1d": -1740.4322154994588,
-          "percent_1d": -0.30416496658780545
+          "absolute_1d": 492.96812613890506,
+          "percent_1d": 0.08639161044126098
         },
         "fungible_info": {
           "name": "Monerium EURe",
@@ -37800,11 +37800,11 @@
           "float": 527781.908155,
           "numeric": "527781.908155"
         },
-        "value": 527645.2126407878,
-        "price": 0.999741,
+        "value": 527625.1569282779,
+        "price": 0.999703,
         "changes": {
-          "absolute_1d": -14.777893428341486,
-          "percent_1d": -0.002800646949452368
+          "absolute_1d": -21.63905823440291,
+          "percent_1d": -0.004101049868765472
         },
         "fungible_info": {
           "name": "USDC",
@@ -38106,11 +38106,11 @@
           "float": 0.0002655783386701,
           "numeric": "0.000265578338670131"
         },
-        "value": 0.018064451103984164,
-        "price": 68.0192940224,
+        "value": 0.017838039838981096,
+        "price": 67.166772442,
         "changes": {
-          "absolute_1d": -0.0001450070003107401,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -0.00019501047882847233,
+          "percent_1d": -1.0814059484760552
         },
         "fungible_info": {
           "name": "Gnosis Token",
@@ -38181,11 +38181,11 @@
           "float": 1,
           "numeric": "1.00000000"
         },
-        "value": 0.00042156615312000003,
-        "price": 0.00042156615312000003,
+        "value": 0.00040560405308999995,
+        "price": 0.00040560405308999995,
         "changes": {
-          "absolute_1d": 2.301352020000081e-06,
-          "percent_1d": 0.548901795228729
+          "absolute_1d": -1.6546850840000005e-05,
+          "percent_1d": -3.91965306385883
         },
         "fungible_info": {
           "name": "HEX",
@@ -38315,11 +38315,11 @@
           "float": 5000,
           "numeric": "5000.000000000000000000"
         },
-        "value": 340096.470112,
-        "price": 68.0192940224,
+        "value": 335815.24581000005,
+        "price": 67.16304916200001,
         "changes": {
-          "absolute_1d": -2730.0231079999357,
-          "percent_1d": -0.7963279273892176
+          "absolute_1d": -3690.0468299999484,
+          "percent_1d": -1.0868893386922096
         },
         "fungible_info": {
           "name": "Gnosis Token",
