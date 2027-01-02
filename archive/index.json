@@ -1,6 +1,12 @@
 {
   "snapshots": [
     {
+      "date": "2027-01-02",
+      "zerion_total": 136028627.18,
+      "debank_total": 134200222.49,
+      "nav_per_gno": 34.66
+    },
+    {
       "date": "2027-01-01",
       "zerion_total": 139611346.39,
       "debank_total": 139219899.51,
